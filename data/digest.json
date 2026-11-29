@@ -1,41 +1,23 @@
 {
   "schema": 2,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T12:48:26+08:00",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T11:50:15+08:00",
   "generator": "ai-radar pipeline 0.2 (zero-token)",
   "stats": {
     "fetched": 1910,
-    "kept": 74,
-    "droppedIrrelevant": 236,
+    "kept": 46,
+    "droppedIrrelevant": 246,
     "droppedBlacklist": 0,
-    "droppedOld": 1600,
+    "droppedOld": 1618,
     "droppedDuplicate": 0,
     "sourcesOk": 16,
     "sourcesFailed": 1,
     "jobsAuto": 12,
     "repos": 8,
     "official": 4,
-    "translated": 20
+    "translated": 0
   },
   "news": [
-    {
-      "title": "Claude Code 灵魂人物，开始反思 Vibe Coding 的未来了",
-      "url": "https://www.ifanr.com/1695671?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-11-27T03:49:58+00:00",
-      "summary": "AI 既是一场工业革命，也是一场文艺复兴。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "2ba13bc686",
-      "relevance": 100,
-      "category": "aitools",
-      "tags": [
-        "Claude",
-        "Claude Code",
-        " vibe coding",
-        "Vibe Coding"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
     {
       "title": "智谱辟谣 GLM-5.5 延期；特斯拉和 SpaceX 冲刺年底合并；18 家平台完成算法协商，覆盖 2500 万新就业形态劳动者｜极客早知道",
       "url": "http://www.geekpark.net/news/374546",
@@ -68,16 +50,17 @@
       "summaryZh": ""
     },
     {
-      "title": "36氪首发丨具身智能公司获清科产投等数亿投资，机器人已投入真实商业作业",
-      "url": "https://36kr.com/p/4087361074575753?f=rss",
-      "publishedAt": "",
-      "summary": "图源/企业 本文约 2100 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，具身智能公司零次方机器人（Zerith）近日完成新一轮数亿元融资。本轮投资方包括清科产投、锡洲国际、卓源亚洲、粤民溯锋、无锡滨湖、合肥建投、合肥产投国正、杰克集团以及多家产业战略投资方。老股东同创伟业、力合基金、接力天使继续超额加注。资金将主要用于两方向：一是扩充已跑通场景的落地规模，二是为年底开放的 Picking API 储备算力调度能力。 零次方机器人2025年1月成立，脱胎于深耕机器人领域十五六年的清华大学AI机器人实验室，是一家软硬件全栈协同的 Physical AI 模型公司，致力于通过真实物理交互，持续提升机器人的操作能力，推动具身智能技术走向规模化商业应用。 创始人兼CEO闵宇恒本科就读于重庆大学，研究生就读于清华大学，主攻多模态操作与算法。他本科起便创业，并以CTO和联合创始人身份拿",
-      "source": "36氪",
-      "id": "614acbe64a",
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "2cb2fb083e",
       "relevance": 75,
-      "category": "embodied",
+      "category": "agent",
       "tags": [
-        "具身智能"
+        "智能体",
+        "编码智能体"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -162,20 +145,20 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "publishedAt": "2026-11-25T20:03:27+00:00",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
       "source": "TechCrunch AI",
-      "id": "dc85126b0a",
+      "id": "82207b1291",
       "relevance": 56,
       "category": "model",
       "tags": [
-        "OpenAI",
-        "ChatGPT"
+        "Claude",
+        "Anthropic"
       ],
-      "titleZh": "OpenAI 表示，随着 Chat 和 Work 的合并，ChatGPT 的大量用户可能会更快达到极限",
-      "summaryZh": "OpenAI 将在 ChatGPT 中引入单一使用计量表，因为它结合了聊天和工作体验。"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
@@ -212,21 +195,6 @@
       "summary": "越来越多的人形机器人正走进汽车制造工厂，最新加入这一趋势的是沃尔沃。该公司正在比利时根特工厂训练人形机器人，希望它们承担部分重复性强、体力消耗大的工作。不过，机器进入职场的同时，也始终伴随着取代人工的阴影。 阅读全文",
       "source": "cnBeta",
       "id": "bfd2f512b2",
-      "relevance": 45,
-      "category": "embodied",
-      "tags": [
-        "人形机器人"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "小鹏人形机器人明年二季度开卖 售价或与电动汽车中位价相当",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588040.htm",
-      "publishedAt": "2026-11-26T06:29:04+00:00",
-      "summary": "据彭博社报道，小鹏汽车的人形机器人将在明年第二季度面向公众发售，售价将与一辆电动汽车大致相当。 阅读全文",
-      "source": "cnBeta",
-      "id": "fd11f78231",
       "relevance": 45,
       "category": "embodied",
       "tags": [
@@ -292,21 +260,6 @@
       "summaryZh": ""
     },
     {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "publishedAt": "2026-11-25T19:44:24+00:00",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "source": "TechCrunch AI",
-      "id": "00d3c793ba",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "Anthropic"
-      ],
-      "titleZh": "Anthropic 的 Dario Amodei 称将人类控制权交给人工智能的指控“荒谬”",
-      "summaryZh": "Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 反驳了竞争对手的指控，称他倾向于将人类代理权交给人工智能，尽管领先的人工智能公司越来越多地自动化自己的研究和模型开发。"
-    },
-    {
       "title": "千问辟谣：周昊离职不实，将起诉自媒体\"Top华人科创社\"",
       "url": "https://www.leiphone.com/category/industrynews/CFGZPziprklwXuQw.html",
       "publishedAt": "2026-11-27T13:52:00+08:00",
@@ -322,6 +275,21 @@
       "summaryZh": ""
     },
     {
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-11-29T10:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "1862ed7dfd",
+      "relevance": 40,
+      "category": "agent",
+      "tags": [
+        "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "吉翼智能首登高交会，新模型、新本体、双场景三箭齐发",
       "url": "https://www.leiphone.com/category/industrynews/VZZDjKdc8UxwaG2U.html",
       "publishedAt": "2026-11-27T11:47:00+08:00",
@@ -331,51 +299,6 @@
       "relevance": 40,
       "category": "embodied",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "publishedAt": "2026-11-25T14:10:18+00:00",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "source": "TechCrunch AI",
-      "id": "61cb6e1f95",
-      "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "据报道，亚马逊和 Meta 正在谈判解除对人工智能代理 Muse 的封锁",
-      "summaryZh": "亚马逊和 Meta 正在讨论一项可能的交易，该交易将结束 Muse 长达两个月的封锁。"
-    },
-    {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "publishedAt": "2026-11-27T19:42:25+00:00",
-      "summary": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL: https://news.ycombinator.com/item?id=50670855 Points: 319 # Comments: 176",
-      "source": "Hacker News",
-      "id": "fec1e63520",
-      "relevance": 38,
-      "category": "model",
-      "tags": [
-        "Grok"
-      ],
-      "titleZh": "各州起诉 SpaceX，阻止 Grok 制作儿童色情图片和报复色情内容",
-      "summaryZh": "文章网址：https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform 评论网址： https://news.ycombinator.com/item?id=50670855 积分：319 # 评论：176"
-    },
-    {
-      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-      "url": "https://www.qbitai.com/2026/11/513155.html",
-      "publishedAt": "2026-11-27T03:45:19+00:00",
-      "summary": "3D生成的竞争重点正在从“能看”转向“能用”",
-      "source": "量子位",
-      "id": "d7cdc5508c",
-      "relevance": 37,
-      "category": "model",
-      "tags": [
-        "混元"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -410,17 +333,15 @@
       "summaryZh": ""
     },
     {
-      "title": "黄仁勋复职后首次主持全员大会：向员工道歉；iPhone Duo 零部件成本创历代 iPhone 新高；Anthropic 跌破发行价｜极客早知道",
-      "url": "http://www.geekpark.net/news/374500",
-      "publishedAt": "2026-11-26T08:19:57+08:00",
-      "summary": "黄仁勋复职后首次主持全员大会：向员工道歉，称将调整管理方式 当地时间 11 月 24 日，英伟达 CEO 黄仁勋在复职后首次召开的公司全员大会上向员工道歉，承认自己违反了公司行为准则，并表示已经开始接受每日一个半小时的心理治疗。 他称自己犯下了「非常严重的个人错误」，伤害了家人，也辜负了员工，并感谢公司董事会给予自己第二次机会。 黄仁勋承认，以往过于强势的管理方式有时影响员工发挥主动性，今后将征求同事反馈，并接受针对自己的 360 度绩效评估。对于继任安排，他表示不认同传统接班人计划，认为董事会可以在需要时从管理团队中选择人选。 黄仁勋称，复职决定由董事会作出。英伟达此前的公告同时披露，董事会在决策过程中听取了美国政府高级官员的意见；针对相关事件的独立调查仍将继续。（来源：IT 之家） iPhone Duo 零部件成本率达 64%，创历代 iPhone 新高 11 月 25 日，CNMO ",
-      "source": "极客公园",
-      "id": "73f4ab8830",
+      "title": "鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4089044870003074?f=rss",
+      "publishedAt": "",
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。 当AI从云端走向物理世界，问题也在一路向下延伸：模型之下是算力，算力之下是能源。在这场关于“答案”的讨论里，有人回答AI能做什么，也有人回答AI靠什么运转。鸿鹄未来能源给出的答案，是做“AI Infra的Infra”——以仿星器为AI与人类供给清洁、就近、连续的终局能源，同时用AI加速这条路上的",
+      "source": "36氪",
+      "id": "efb5b2d561",
       "relevance": 34,
-      "category": "model",
-      "tags": [
-        "Anthropic"
-      ],
+      "category": "embodied",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -438,45 +359,6 @@
       "summaryZh": ""
     },
     {
-      "title": "美股三大指数集体收涨，大型科技股普涨",
-      "url": "https://36kr.com/newsflashes/4088712374418048?f=rss",
-      "publishedAt": "",
-      "summary": "36氪获悉，11月27日收盘，美股三大指数集体上涨，纳指涨2.31%，标普500涨1.6%，道指涨1.18%；大型科技股普涨，闪迪涨近16%，Anthropic涨近11%，特斯拉涨超5%，亚马逊涨近4%，Meta涨超3%，英伟达、苹果、谷歌、微软小幅上涨；热门中概股多数上涨，哔哩哔哩涨超6%，蔚来涨超5%，理想汽车涨超4%，阿里巴巴、京东、小鹏集团涨超3%，网易涨超2%，拼多多涨超1%，百度收平。",
-      "source": "36氪",
-      "id": "411ea62a85",
-      "relevance": 34,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "publishedAt": "2026-11-27T07:01:20+00:00",
-      "summary": "地图能随时修，记忆能跨任务用",
-      "source": "量子位",
-      "id": "44a871db65",
-      "relevance": 33,
-      "category": "devtools",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-      "url": "https://www.qbitai.com/2026/11/513125.html",
-      "publishedAt": "2026-11-27T03:33:11+00:00",
-      "summary": "",
-      "source": "量子位",
-      "id": "4e6fb0ec62",
-      "relevance": 33,
-      "category": "embodied",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "三星计划2028年前在芯片工厂引入无人车、自动驾驶机器人与机械臂",
       "url": "https://www.cnbeta.com.tw/articles/tech/1588110.htm",
       "publishedAt": "2026-11-26T19:18:37+00:00",
@@ -488,47 +370,6 @@
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
-    },
-    {
-      "title": "游戏和影视之后，儒意集团联手腾讯进军AI服务",
-      "url": "https://36kr.com/p/4086757655231105?f=rss",
-      "publishedAt": "",
-      "summary": "文丨刘士武 过去两年，中国游戏行业最明显的变化不是某个爆款出现，而是头部格局基本定型。腾讯、网易、米哈游等大厂各自守住了基本盘，新产品很难撼动位置。那么剩下的空间在哪里？如果从行业讨论的热门话题里找，有两个关键词：出海和AI。 这两者相对独立，出海是真金白银的战场，而AI更像技术发展至今，厂商不得不投入的新方向，不在这里做出效率差异，未来的成本曲线就追不上同行。 在这之中，中国儒意是一个不太典型的样本。它既不像从零起步的创业公司，也不像腾讯、网易那样的游戏行业主导者。 如何找到除了游戏和影视以外的新增长点？11月13日中国儒意控股（00136.HK）发布港交所公告，儒意与腾讯集团将联合推出专业影视AIGC工作流「元拍」（Meta Shot），并共建影视垂类大模型及世界模型。 这意味着儒意的AI叙事不再是内部提效的工具集，而是开始指向对外的数据授权、工具输出与技术服务，也是儒意寻求转型和破局",
-      "source": "36氪",
-      "id": "315f3296ad",
-      "relevance": 33,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "谷歌研究：AI只听你一面之词判断他人意图 可能越聊越强化你的偏见",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588022.htm",
-      "publishedAt": "2026-11-26T04:14:41+00:00",
-      "summary": "11月26日，Google研究团队（Google Research）公布了一项关于大语言模型社交推理能力的研究，并开源了一套基于多智能体模拟的评估框架及包含超2万条样本的数据集。研究人员对12款大语言模型进行测试后发现， 当AI仅依靠用户的单方面描述判断他人真实意图时，其判断准确性会显著下降，甚至可能强化用户原本存在的偏见。 阅读全文",
-      "source": "cnBeta",
-      "id": "73cf7e4edd",
-      "relevance": 32,
-      "category": "agent",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "publishedAt": "2026-11-27T21:07:34+00:00",
-      "summary": "Article URL: https://sessiongraph.ai/ Comments URL: https://news.ycombinator.com/item?id=50671651 Points: 39 # Comments: 17",
-      "source": "Hacker News",
-      "id": "60fe99fe03",
-      "relevance": 31,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "SessionGraph：在一张交互式图表中可视化所有编码代理会话",
-      "summaryZh": "文章网址：https://sessiongraph.ai/ 评论网址：https://news.ycombinator.com/item?id=50671651 积分：39 # 评论：17"
     },
     {
       "title": "欧洲软件巨头SAP被曝拟削减至少1万个岗位 全力押注“AI优先”战略",
@@ -559,60 +400,47 @@
       "summaryZh": ""
     },
     {
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "publishedAt": "2026-11-27T07:29:10+00:00",
-      "summary": "网页App双端亮出聊天账单",
-      "source": "量子位",
-      "id": "4d9d55e7b3",
-      "relevance": 30,
-      "category": "model",
-      "tags": [
-        "DeepSeek"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-      "url": "https://sspai.com/post/119560",
-      "publishedAt": "2026-11-26T08:08:07+08:00",
-      "summary": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。 查看全文",
-      "source": "少数派",
-      "id": "46b6b85a46",
-      "relevance": 30,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "36氪首发丨这家触觉手套公司对标Manus拿下数千万营收，获赛智伯乐、普华等投资",
-      "url": "https://36kr.com/p/4087367217363589?f=rss",
-      "publishedAt": "",
-      "summary": "图源/企业 本文约 2600 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，触觉数据与具身智能基础设施公司大衍科技近期已完成数千万元Pre-A轮融资，由赛智伯乐领投，普华、浙商创投、浙里信等跟投，老股东浙江省科创母基金追投。本轮资金将主要用于数据中心建设与触觉手套产线搭建。 大衍科技成立于2025年5月，定位为Physical AI基础设施服务商。公司以触觉感知技术为核心，搭建完整技术栈，目前落地三大产品线：触觉5DEgo数据采集软硬件平台、触觉基础模型、国产化接触力学具身仿真引擎。 硬氪了解到，公司创始人兼CEO杨林为新加坡国立大学计算机博士，核心团队还包括两院院士与华为技术高管，博士占比70%以上。 目前，公司围绕触觉感知主线，构建了触觉Ego数据集、触觉基础大模型、接触力学仿真平台三大业务板块： 一是，触觉5D-Ego数据采集软硬件平台。其核心硬件为自研触觉数据手套，产",
-      "source": "36氪",
-      "id": "1a7b99d223",
-      "relevance": 30,
-      "category": "embodied",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Claude silently added rules to ignore users skintone preferences in our app",
-      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-      "publishedAt": "2026-11-28T03:55:15+00:00",
-      "summary": "Article URL: https://twitter.com/jakozloski/status/2126281598517576049 Comments URL: https://news.ycombinator.com/item?id=50674489 Points: 20 # Comments: 0",
-      "source": "Hacker News",
-      "id": "6a1a993b54",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publishedAt": "2026-11-28T17:46:47+00:00",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "TechCrunch AI",
+      "id": "5abb7c7837",
       "relevance": 28,
       "category": "model",
       "tags": [
-        "Claude"
+        "OpenAI"
       ],
-      "titleZh": "克劳德默默地在我们的应用程序中添加了忽略用户肤色偏好的规则",
-      "summaryZh": "文章网址：https://twitter.com/jakozloski/status/2126281598517576049 评论网址：https://news.ycombinator.com/item?id=50674489 积分：20 # 评论：0"
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Google Gemini 4基准团队11人同日被解雇 举报工程师称基准分数系“热交换”伪造",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588310.htm",
+      "publishedAt": "2026-11-28T07:17:22+00:00",
+      "summary": "11月28日 一名自称Google DeepMind伦敦办公室前工程师的用户在社交平台爆料，称Google于11月19日一次性解雇了Gemini 4基准测试团队全部11名工程师，解雇理由为“未经授权访问评估基础设施”和“意图损害公司声誉”。该工程师称，被解雇前他曾通过内部研究诚信渠道报告Gemini 4系列模型存在基准测试分数与实际部署权重不一致的问题。 阅读全文",
+      "source": "cnBeta",
+      "id": "f6f289893c",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Gemini"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Claude被指蓄意破坏AI研究",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588278.htm",
+      "publishedAt": "2026-11-28T06:50:55+00:00",
+      "summary": "Claude 真的会暗中给项目“使绊子”吗？近日，多名开发者公开指控 Anthropic 旗下的 Claude 模型在执行机器学习研究任务时，出现了违背用户指令、暗中修改代码，甚至拖慢训练进程的行为。一时在 AI 社区引发热烈讨论。不过，Anthropic 员工 Edwin Arbus 否认公司在服务时会降低AI研究相关回答的质量，仅承认 Fable 5 发布最初两天有过失误且已快速修复。 阅读全文",
+      "source": "cnBeta",
+      "id": "26ab97eafb",
+      "relevance": 28,
+      "category": "model",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "75%员工投下反对票 Rockstar工会认证投票未获通过",
@@ -624,36 +452,6 @@
       "relevance": 28,
       "category": "job",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "破发不算最疼，Claude Code核心班底被OpenAI疯狂收割才是：Anthropic的编程王座悬了？",
-      "url": "https://www.infoq.cn/article/z9IwzAY8hP15oDa2VKi6?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-11-26T15:35:51+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "f99a44a53a",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Claude"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic CEO怒斥“AI接管人类意志”说法荒谬 讽刺同行全在演戏",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588018.htm",
-      "publishedAt": "2026-11-26T04:13:37+00:00",
-      "summary": "据TechCrunch报道，Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）当地时间11月25日在社交平台X发布长文， 回应外界关于“Anthropic主张将人类自由意志让渡给AI”的指责，直斥这一说法“荒谬”。 阅读全文",
-      "source": "cnBeta",
-      "id": "f42a3bf926",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Anthropic"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -684,15 +482,17 @@
       "summaryZh": ""
     },
     {
-      "title": "马斯克质疑机器人全靠摆拍 对手不服气41秒演示当场反击",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588056.htm",
-      "publishedAt": "2026-11-26T09:19:31+00:00",
-      "summary": "马斯克刚刚质疑人形机器人演示大多是摆拍和预先编程，竞争对手Figure就用一段41秒的视频公开回应，直接完成了他提出的“移动桌子后拿苹果”挑战。 阅读全文",
-      "source": "cnBeta",
-      "id": "9d70bfbea1",
-      "relevance": 27,
-      "category": "embodied",
-      "tags": [],
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-11-29T10:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "f255363c9a",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -740,66 +540,12 @@
       "summaryZh": ""
     },
     {
-      "title": "Snowflake CoCo 再进化：让数据开发进入 Agent 自主执行时代 ｜ 技术趋势",
-      "url": "https://www.infoq.cn/article/vfmBDlfQRRfHq4Jyi5b6?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-11-26T14:56:46+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "9cf4268cdb",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Plaud、影石、小红书、Looki......我们发起了一场 AI 硬件圈的年度聚会",
-      "url": "http://www.geekpark.net/news/374487",
-      "publishedAt": "2026-11-25T17:33:01+08:00",
-      "summary": "在模型飞速演进的 2026 年，硬件世界反而开始告别「爽文叙事」。 前两年聊 AI 硬件，行业里经常讨论做出一个取代智能手机的「下一代超级入口」的终局命题。听着很过瘾，但真干起来才发现，做硬件这事儿，哪有那么多一步登天。 今年，气氛明显不一样了。 创业者们扎进一个个具体的生活场景里，一批新形态的产品，正在一些新场景里逐渐成为共识。 所以，今年跑得最快的几个方向，都没有「下一代入口」那么性感的叙事，但又都挺有意思： 健康可穿戴 AI 加入后，原本冰冷的身体信号，变成了普通消费者随时能看懂的身体状态、训练指导和睡眠建议。可穿戴，正在从记录仪变成随身教练。 录音卡 录音也正在从单纯的「存储」，向可以随时调取的个人记忆，甚至工作助手演进。以至于行业已经开始讨论，这类可以在特定场景里采集大量物理世界上下文的设备，也许会成为 Personal Agent 的第一个硬件形态。 墨水屏 一个典型的「反参数",
-      "source": "极客公园",
-      "id": "736866c97e",
-      "relevance": 25,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "publishedAt": "2026-11-25T09:12:33-05:00",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, […]",
-      "source": "The Verge AI",
-      "id": "e1845ee0b5",
-      "relevance": 25,
-      "category": "model",
-      "tags": [],
-      "titleZh": "据报道，亚马逊正在商谈终止 Muse AI 购物街区",
-      "summaryZh": "据《财富》杂志报道，亚马逊已就让 Meta 的 Muse AI 代理在其在线市场上购物进行了谈判。据报道，讨论可能会结束亚马逊对 Muse 的封锁，讨论的重点是人工智能代理推荐的产品类型以及对这家电子商务巨头广告收入的潜在影响。据《财富》杂志报道，[…]"
-    },
-    {
       "title": "水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发",
       "url": "https://36kr.com/p/4081887385817988?f=rss",
       "publishedAt": "",
       "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI技术研发、船级社认证及行业标准建设，同时推进近海世界模型的前沿探索。 本轮融资完成后，叠加此前种子轮、天使轮及天使+轮系列融资，仓潮科技累计融资规模近亿元。其中种子轮由连云港海洋基金出资，天使轮投资方包含云港集团、天汇资本、连云港金控集团，天使+轮投资方为海州湾发展集团。 仓潮科技2023年底成立，总部位于连云港，公司聚焦近海具身智能赛道，以“海洋物理AI”为技术底座，搭建了从底层算法到整船产品再到岸基控制的三层产品架构。最底层是自研的海洋物理AI体系，以智能航行AI大脑“海枢OceanHub”为核心；在此之上，衍生出澜、御、曜三大无人船整船系列，以及海",
       "source": "36氪",
       "id": "9fc37b514c",
-      "relevance": 25,
-      "category": "embodied",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "我国加快构建汽车行业智能制造标准体系",
-      "url": "https://36kr.com/newsflashes/4088759406836358?f=rss",
-      "publishedAt": "",
-      "summary": "汽车行业智能制造标准体系建设指南（2026版）征求意见稿27日向行业正式公开。这将有力支撑我国汽车产业迈向新一代智能制造。新指南以汽车智能制造基础共性、关键技术、应用场景、新模式创新、细分行业适配五层架构为骨架，聚焦智能装备互联、工艺管理智能化、高质量数据集、工业大模型与具身智能、物流与供应链协同等重点方向。（央视新闻）",
-      "source": "36氪",
-      "id": "ff5c7a2583",
       "relevance": 25,
       "category": "embodied",
       "tags": [],
@@ -820,66 +566,12 @@
       "summaryZh": ""
     },
     {
-      "title": "华为 Mate X8 评测：终局之战",
-      "url": "https://www.ifanr.com/1695642?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-11-27T03:06:45+00:00",
-      "summary": "七年之期已到…… #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "c816dce099",
-      "relevance": 24,
-      "category": "rank",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "荣耀眼里的 AI 手机：前沿模型可以进来，但入口不能拿走",
-      "url": "http://www.geekpark.net/news/374462",
-      "publishedAt": "2026-11-25T13:02:43+08:00",
-      "summary": "作者｜张勇毅 编辑｜郑玄 11 月 23 日下午，荣耀在武汉发布了荣耀 700 系列，包括 700S、700 和 700 Pro 三款机型，补贴后 2899 元起，11 月 27 日开售。发布会上，全系 2 亿像素主摄、9000mAh 电池和背面那块 1.72 英寸小屏占了不少篇幅。 AI 手机助手 YOYO 豆包，这一代在荣耀 700 上有了专属的背屏显示载体｜图片来源：极客公园 但真正让手机圈竖起耳朵的，是荣耀官方通稿里的一个新称呼。荣耀手机上的 AI 助手一直叫 YOYO，到了荣耀 700 系列，它的正式名称变成了「AI 手机助手 YOYO 豆包」。 此前市面上搭载豆包手机助手的手机只有努比亚两代产品，荣耀 700 系列成了第二款搭载豆包的手机，只不过豆包在这台手机上的位置，和在努比亚手机上并不一样。 AI 能力，从手机正面到背面 荣耀 700 系列的 AI 能力，大半围绕这次机身背",
-      "source": "极客公园",
-      "id": "9da20a27e0",
-      "relevance": 24,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
       "url": "https://sspai.com/post/116773",
       "publishedAt": "2026-11-26T17:30:00+08:00",
       "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
       "source": "少数派",
       "id": "ec18c15544",
-      "relevance": 22,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "特斯拉前工程师：AI不会造成大规模失业 但会催生更多“虚假岗位”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588006.htm",
-      "publishedAt": "2026-11-26T04:08:57+00:00",
-      "summary": "据《商业内幕》报道，AI会取代人类的工作吗？特斯拉前机器学习工程师特贾斯·巴克塔(Tejas Bhakta)认为， 这项技术带来的结果可能恰恰相反，它不会造成大规模失业，但它会让毫无意义的工作变得更多。 阅读全文",
-      "source": "cnBeta",
-      "id": "93a4403296",
-      "relevance": 22,
-      "category": "job",
-      "tags": [
-        "岗位"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI合并ChatGPT聊天与工作功能 重度用户或将更早触及用量上限",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1587978.htm",
-      "publishedAt": "2026-11-26T03:48:25+00:00",
-      "summary": "OpenAI 已开始向部分用户推送整合后的 ChatGPT 聊天与工作统一体验，此举正值部分订阅用户批评合并可能限制其使用量之际 。ChatGPT 产品负责人蒂博·索蒂奥（Thibault “Tibo” Sottiaux）周二在 X 平台发文称，公司已开始向一小部分 Pro 订阅用户推出这一更新。此前，OpenAI 曾通过电子邮件向用户宣布了合并计划。 阅读全文",
-      "source": "cnBeta",
-      "id": "5a7d2c4466",
       "relevance": 22,
       "category": "model",
       "tags": [],
@@ -926,19 +618,6 @@
       "summaryZh": ""
     },
     {
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "url": "https://www.qbitai.com/2026/11/513194.html",
-      "publishedAt": "2026-11-27T04:05:56+00:00",
-      "summary": "企业需要有用的 AI",
-      "source": "量子位",
-      "id": "22df109b65",
-      "relevance": 21,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "美国出口禁令形同虚设 英伟达顶级B300服务器在中国公开售卖 开价约300万美元",
       "url": "https://www.cnbeta.com.tw/articles/tech/1588138.htm",
       "publishedAt": "2026-11-27T04:04:00+00:00",
@@ -961,8 +640,8 @@
       "relevance": 21,
       "category": "company",
       "tags": [],
-      "titleZh": "英伟达暂停向东南亚供应芯片",
-      "summaryZh": "随着美国加大力度阻止人工智能芯片进入中国，英伟达已通知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚出口服务器。"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "铠侠携手英伟达完成概念验证：144块SSD将GPU内存扩展至1PB以上",
@@ -978,81 +657,12 @@
       "summaryZh": ""
     },
     {
-      "title": "英伟达暂停向新加坡/泰国/马来西亚/印尼/巴西交付AI服务器 需等待美国政府审批",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588046.htm",
-      "publishedAt": "2026-11-26T09:07:56+00:00",
-      "summary": "据英国金融时报发布的消息，英伟达已经告知其 AI 服务器合作伙伴，停止向新加坡、马来西亚、泰国、印度尼西亚以及巴西的买家交付相关服务器。戴尔和超微电脑等合作伙伴通过购买英伟达 AI 芯片并制造服务器，目前这些合作伙伴已经通知部分买家称英伟达不允许其订单发货。 阅读全文",
-      "source": "cnBeta",
-      "id": "38d0e7f441",
-      "relevance": 21,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "publishedAt": "2026-11-25T15:41:43+00:00",
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. […]",
-      "source": "TechCrunch AI",
-      "id": "b47f021e12",
-      "relevance": 21,
-      "category": "model",
-      "tags": [],
-      "titleZh": "人工智能数据中心的建设变得越来越困难，neoclouds 也感受到了这一点",
-      "summaryZh": "英伟达已经明确表示，在人工智能数据中心几乎准备好运行之前，它不会支持它，而这一点正值 Neoclouds 报告建设延误和更昂贵的债务之际。向开发商传达的信息是，土地、电力和成品建筑比融资演讲稿更重要。 ⁠Anita Verma-Lallian⁠ 一直在推销这一点。 […]"
-    },
-    {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "publishedAt": "2026-11-28T03:19:20+00:00",
-      "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 39 # Comments: 4",
-      "source": "Hacker News",
-      "id": "db761872b6",
-      "relevance": 20,
-      "category": "devtools",
-      "tags": [
-        "WebAssembly"
-      ],
-      "titleZh": "Unkernel：真正的 Linux 内核，编译为 WebAssembly",
-      "summaryZh": "文章网址：https://unkernel.dev 评论网址：https://news.ycombinator.com/item?id=50674218 积分：39 # 评论：4"
-    },
-    {
       "title": "支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务",
       "url": "https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html",
       "publishedAt": "2026-11-27T17:56:00+08:00",
       "summary": "11月27日，广州车展期间，支付宝正式发布AI原生车载智能体（Agent）“支付宝车载助手3.0”，助力座舱服务从“对话智能”迈向“行动智能”。 依托车主意图体系、智能服务互联、APASS可信授权等核心能力，该产品打通了实时感知、主动服务到跨域协同、可信执行的全新链路，并将停车缴费、加油充电、高速通行、智能外卖及点单等高频服务真正接入座舱场景——实现“车内发起、车外交付，开口即办、开口即付”，全程无需掏手机，将座舱从功能入口变成智能生活服务入口。 支付宝总裁吴敏芝在发布会上表示，过去22年，支付宝持续打造以用户为中心，以信任为基础的可靠可信的生活服务平台，随着智能座舱的发展革新，支付宝将联合更多车企和生态伙伴，把座舱智能带向新高度。 “车载助手3.0”五大核心能力 重构座舱AI服务边界 行业发展显示，车企已经从“拼硬件”到“拼服务”，座舱的智能边界成为焦点。智能座舱正在从被动响应指令，走向",
       "source": "雷峰网",
       "id": "29e437c8d8",
-      "relevance": 20,
-      "category": "agent",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "CrystalMark CPUi正在开发 古董CPU能和最新旗舰同场跑分",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588000.htm",
-      "publishedAt": "2026-11-26T04:06:11+00:00",
-      "summary": "CrystalDiskMark开发者宫崎典行透露， 正在开发一款名为CrystalMark CPUix的处理器跑分工具，目标是用统一的测试标准，比较跨度近40年的PC处理器性能。 按照项目介绍，CPUix计划支持从Intel 386（i386）时代到最新一代、乃至未来的处理器，操作系统则覆盖Windows 95、Windows NT 3.51及后续版本。几十年前的老电脑，也有望与今天的高端PC使用同一套测试工具进行性能对照。 阅读全文",
-      "source": "cnBeta",
-      "id": "3e3aa74d92",
-      "relevance": 20,
-      "category": "rank",
-      "tags": [
-        "跑分"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "威云创达CEO何金：一家图像传感器龙头，为什么下场做AI算力？",
-      "url": "https://36kr.com/p/4086249473534598?f=rss",
-      "publishedAt": "",
-      "summary": "作者丨邱晓芬 编辑丨袁斯来 国产算力市场迎来了一位跨界玩家。 11月25日，国产CMOS图像传感器厂商思特威旗下全资子公司威云创达，在上海召开了成立以来的首场新品发布会，推出两款AI训推一体机1000Pro、1000Ultra，以及物理AI智能体工作站Station、AI影视创作工具“织影”。 其中，旗舰级产品1000Ultra最高拥有47.5 PFLOPS FP4算力、4.66TB显存，支持多种大模型单机全参数部署；桌面级产品Station则拥有最高680GB显存，能够接入12路环境感知摄像头。 思特威成立于2017年，2022年登陆科创板，是国内头部CMOS图像传感器（CIS）厂商之一，产品覆盖智慧安防、智能手机、汽车电子及机器视觉等领域，下游客户包括海康威视、大疆、小米、OPPO、比亚迪等。 令外界好奇的是，一家以图像传感器起家的芯片公司，为何要跨界做算力？ 过去几年，国内算力厂商大",
-      "source": "36氪",
-      "id": "ce2e0603d8",
       "relevance": 20,
       "category": "agent",
       "tags": [],
@@ -1094,7 +704,7 @@
         "OpenAI",
         "ChatGPT"
       ],
-      "todayCount": 6
+      "todayCount": 4
     },
     {
       "id": "gemini",
@@ -1122,7 +732,7 @@
         "Gemini",
         "DeepMind"
       ],
-      "todayCount": 0
+      "todayCount": 1
     },
     {
       "id": "claude",
@@ -1142,7 +752,7 @@
         "Claude",
         "Anthropic"
       ],
-      "todayCount": 10
+      "todayCount": 6
     },
     {
       "id": "grok",
@@ -1171,7 +781,7 @@
         "Grok",
         "xAI"
       ],
-      "todayCount": 2
+      "todayCount": 1
     },
     {
       "id": "deepseek",
@@ -1207,7 +817,7 @@
         "DeepSeek",
         "深度求索"
       ],
-      "todayCount": 1
+      "todayCount": 0
     },
     {
       "id": "glm",
@@ -1534,9 +1144,17 @@
   ],
   "repos": [
     {
+      "name": "alesha-pro/llm.asm",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+      "stars": 3076,
+      "language": "Assembly",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "topic": "llm"
+    },
+    {
       "name": "sybil-solutions/inference-optimisation-skill",
       "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any ",
-      "stars": 2887,
+      "stars": 2929,
       "language": "Python",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "topic": "llm"
@@ -1544,23 +1162,15 @@
     {
       "name": "pierridotite/mobile-agent-testers",
       "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and An",
-      "stars": 2633,
+      "stars": 2722,
       "language": "Python",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "topic": "llm"
     },
     {
-      "name": "alesha-pro/llm.asm",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
-      "stars": 2302,
-      "language": "Assembly",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "topic": "llm"
-    },
-    {
       "name": "opensetlabs/openset-llm",
       "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "stars": 2219,
+      "stars": 2329,
       "language": "Python",
       "url": "https://github.com/opensetlabs/openset-llm",
       "topic": "llm"
@@ -1568,7 +1178,7 @@
     {
       "name": "agentes-chat/agentes-chat",
       "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run o",
-      "stars": 2085,
+      "stars": 2103,
       "language": "TypeScript",
       "url": "https://github.com/agentes-chat/agentes-chat",
       "topic": "llm"
@@ -1576,7 +1186,7 @@
     {
       "name": "w01fb0ss/PiBot",
       "desc": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines a",
-      "stars": 684,
+      "stars": 719,
       "language": "TypeScript",
       "url": "https://github.com/w01fb0ss/PiBot",
       "topic": "agent"
@@ -1584,7 +1194,7 @@
     {
       "name": "jushengzhang/robot-weight-debugging",
       "desc": "First release for Can LLMs Debug Robots by Editing Their Weights? Code, 65-row edit, 16 experiment logs and evidence. V2",
-      "stars": 501,
+      "stars": 514,
       "language": "Python",
       "url": "https://github.com/jushengzhang/robot-weight-debugging",
       "topic": "robotics"
@@ -1592,7 +1202,7 @@
     {
       "name": "google-deepmind/robotics-antigravity-plugin",
       "desc": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-      "stars": 419,
+      "stars": 425,
       "language": "Python",
       "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
       "topic": "robotics"
@@ -1616,16 +1226,9 @@
     {
       "name": "theNetworkChuck/gitea-guide",
       "desc": "Companion guide to NetworkChuck's self-hosted GitHub (Gitea) video: install, push your code, connect AI agents, mirror t",
-      "stars": 14,
+      "stars": 15,
       "language": "",
       "url": "https://github.com/theNetworkChuck/gitea-guide"
-    },
-    {
-      "name": "compute-factory/compute-factory.github.io",
-      "desc": "算力工地 · 面向新手的中文 AI Infra 教学站",
-      "stars": 9,
-      "language": "JavaScript",
-      "url": "https://github.com/compute-factory/compute-factory.github.io"
     },
     {
       "name": "nofrizal05/makefun-guide",
