@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T19:35:32+08:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T12:32:19+08:00",
   "generator": "ai-radar pipeline 0.2 (zero-token)",
   "stats": {
-    "fetched": 1924,
-    "kept": 77,
-    "droppedIrrelevant": 261,
+    "fetched": 1926,
+    "kept": 74,
+    "droppedIrrelevant": 254,
     "droppedBlacklist": 0,
-    "droppedOld": 1586,
-    "droppedDuplicate": 0,
+    "droppedOld": 1597,
+    "droppedDuplicate": 1,
     "sourcesOk": 16,
     "sourcesFailed": 1,
     "jobsAuto": 12,
@@ -52,31 +52,18 @@
       "summaryZh": ""
     },
     {
-      "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",
-      "url": "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
-      "publishedAt": "2026-12-03T18:55:00+08:00",
-      "summary": "要闻提示 1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元 3.华为给鸿蒙6万员工加工资 4.曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知 5.腾讯要求员工使用自研模型混元？知情人士回应 6.字节剪映系换帅，支颖出任负责人，张楠卸任 7.豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证 8.大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车 今日头条 跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 12月1日消息，美国太空探索技术公司（SpaceX）首席执行官马斯克当天接受采访时再次谈及外星人话题，引发关注。采访中，他表示自己没有看到外星人存在的证据，并称外星人不来地球，也许是因为人类对他们来说“太原始了”。 马斯克在",
-      "source": "雷峰网",
-      "id": "0868633a70",
-      "relevance": 85,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "publishedAt": "2026-12-02T14:35:00+00:00",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "source": "TechCrunch AI",
-      "id": "073df83ef7",
-      "relevance": 81,
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-05T10:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "e83b8d3623",
+      "relevance": 93,
       "category": "model",
       "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Agent"
+        "Claude",
+        "工具调用",
+        "Claude Code"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -93,6 +80,22 @@
       "tags": [
         "Agent",
         "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "近四分之三企业已部署智能体AI 四成预计将因之裁员",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589376.htm",
+      "publishedAt": "2026-12-04T16:33:17+00:00",
+      "summary": "最新调查显示，智能体人工智能（agentic AI）在企业中的落地速度远超外界预期，但其带来的冲击也正逐渐显现。TECHnalysis Research对全美十大行业、逾1000名中大型企业IT决策者进行的调查，清晰揭示了这项技术的\"双刃剑\"特性。 阅读全文",
+      "source": "cnBeta",
+      "id": "ba3ad6bace",
+      "relevance": 69,
+      "category": "agent",
+      "tags": [
+        "智能体",
+        "裁员"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -141,53 +144,6 @@
       "summaryZh": ""
     },
     {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "publishedAt": "2026-12-03T15:36:15-05:00",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-      "source": "The Verge AI",
-      "id": "73df32e1d0",
-      "relevance": 62,
-      "category": "model",
-      "tags": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "publishedAt": "2026-12-02T14:00:00+00:00",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "source": "TechCrunch AI",
-      "id": "b8d920698c",
-      "relevance": 62,
-      "category": "model",
-      "tags": [
-        "Claude",
-        "Anthropic"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "圆桌对话：场景为王——具身智能落地文商旅的机遇与困境 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4096278396961281?f=rss",
-      "publishedAt": "",
-      "summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。 接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。 帮主（乔建龙） | 《AI局内人》主编（主持） 刘理 | 千丁智能CEO 马靓婧 | 智平方智魔方总经理 闵海波 | 爱宾果集团创始人、董事长 郑佳 | 中银律所合伙人 主持人/",
-      "source": "36氪",
-      "id": "2dd3fee0ac",
-      "relevance": 61,
-      "category": "embodied",
-      "tags": [
-        "具身智能"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "Google Gemini Tasks智能体功能向所有用户免费开放",
       "url": "https://www.cnbeta.com.tw/articles/tech/1589228.htm",
       "publishedAt": "2026-12-04T03:07:06+00:00",
@@ -199,6 +155,21 @@
       "tags": [
         "Gemini",
         "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-05T00:28:37+00:00",
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "6c08cd9a6a",
+      "relevance": 56,
+      "category": "embodied",
+      "tags": [
+        "人形机器人"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -252,35 +223,6 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "publishedAt": "2026-12-02T01:05:00+00:00",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "source": "OpenAI News",
-      "id": "a7ba952ed8",
-      "relevance": 56,
-      "category": "model",
-      "tags": [
-        "OpenAI",
-        "ChatGPT"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
-      "url": "http://www.geekpark.net/news/374752",
-      "publishedAt": "2026-12-01T21:28:22+08:00",
-      "summary": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年 1 月。 同一天，OpenAI CEO Sam Altman 等人也联名发文，主张超级智能比人聪明多少应该有上限。 Anthropic 点名要限的这种自进化，另一个名字叫递归自我改进，缩写是 RSI，就是让 AI 帮着造下一代 AI。而两家共同的对手谷歌，这个秋天刚靠它回到第一。 11 月早些时候，旧金山的一场开发者大会上，谷歌负责 Gemini 出厂调教的副总裁 Melvin Johnson 上台，头一件事是把外界骂谷歌的话念了",
-      "source": "极客公园",
-      "id": "7c9e3b338b",
-      "relevance": 53,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "阿里巴巴“百慕大”科研大模型向全球科学家开放",
       "url": "https://www.cnbeta.com.tw/articles/tech/1589320.htm",
       "publishedAt": "2026-12-04T07:29:46+00:00",
@@ -305,6 +247,21 @@
       "tags": [
         "智能体",
         "多智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+      "publishedAt": "2026-12-04T20:28:15+00:00",
+      "summary": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。知情人士透露，欧盟执行机构欧盟委员会计划最快本月对这两家公司启动正式调查程序，但这一决定也可能推迟至明年1月。 阅读全文",
+      "source": "cnBeta",
+      "id": "a476785bdf",
+      "relevance": 48,
+      "category": "agent",
+      "tags": [
+        "智能体"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -338,15 +295,33 @@
       "summaryZh": ""
     },
     {
-      "title": "机器人开始求签了，年轻人还想让它干点什么？",
-      "url": "http://www.geekpark.net/news/374784",
-      "publishedAt": "2026-12-02T12:16:32+08:00",
-      "summary": "具身智能正在从「少数人的玩具」，走向大众应用。 作者｜Li Yuan 编辑｜郑玄 神明会眷顾机械臂吗？ 在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。 他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。 两人还准备了签筒，想把求签的流程也交给机器人。人用手晃一晃的事情，到了机械臂这里，却得琢磨怎样保持倾角、控制频率，让一根签慢慢滑出来。古老仪式里的每一个小动作，都成了新的技术挑战。 类似的脑洞，在现场还有不少。机械臂拿起扫把和簸箕，开始清扫桌面；面对一件衣服，要试试从短袖换成长袖，还能不能叠好。有人甚至搬来了锅和漏勺，挑战煮饺子——下锅之后，还得想办法把饺子捞进碗里。 这些任务，选手要在 48 小时内完成开发。而这次比赛有一个不同寻常的要求： 不能针对任务重",
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "url": "http://www.geekpark.net/news/374930",
+      "publishedAt": "2026-12-05T08:10:10+08:00",
+      "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻） 抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体 12 月 3 日，抖音开放平台在 宣布推出官方命令行工具 Douyin CLI，并开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。 该工具希望把用户抖音账号与",
       "source": "极客公园",
-      "id": "595382ad5f",
-      "relevance": 41,
-      "category": "embodied",
-      "tags": [],
+      "id": "fdd620702d",
+      "relevance": 40,
+      "category": "agent",
+      "tags": [
+        "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "publishedAt": "2026-12-05T01:02:50+00:00",
+      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 8 # Comments: 1",
+      "source": "Hacker News",
+      "id": "bcd077b20f",
+      "relevance": 40,
+      "category": "rank",
+      "tags": [
+        "benchmark",
+        "Benchmark"
+      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -361,6 +336,22 @@
       "category": "agent",
       "tags": [
         "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "publishedAt": "2026-12-04T16:33:53+00:00",
+      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 167 # Comments: 102",
+      "source": "Hacker News",
+      "id": "d004d5b27e",
+      "relevance": 40,
+      "category": "aitools",
+      "tags": [
+        " vibe coding",
+        "Vibe Coding"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -424,6 +415,36 @@
       "summaryZh": ""
     },
     {
+      "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589380.htm",
+      "publishedAt": "2026-12-04T20:28:24+00:00",
+      "summary": "根据周四发给员工的一份备忘录，OpenAI 正推动员工优先开展能在短期内增加营收的工作，而不是扩大用户基数。这份备忘录概述了一项在预计明年首次公开募股（IPO）前强化公司财务状况的计划。在这份备忘录中，OpenAI 总裁格雷格·布罗克曼表示，在 IPO 筹备阶段，公司将不再把用户数量作为最重要的指标。相反，这家 ChatGPT 的制造商将把“时间折现营收”作为其“北极星”指标，该指标通常指未来营收的现值。 阅读全文",
+      "source": "cnBeta",
+      "id": "d4177a85f0",
+      "relevance": 39,
+      "category": "model",
+      "tags": [
+        "OpenAI"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "publishedAt": "2026-12-04T18:03:19+00:00",
+      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 330 # Comments: 187",
+      "source": "Hacker News",
+      "id": "977b13d55e",
+      "relevance": 39,
+      "category": "model",
+      "tags": [
+        "Claude"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
       "url": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
       "publishedAt": "2026-12-04T10:12:00+08:00",
@@ -448,19 +469,6 @@
       "tags": [
         "智能体"
       ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "publishedAt": "2026-12-03T10:17:40-05:00",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
-      "source": "The Verge AI",
-      "id": "79ba6ee54a",
-      "relevance": 37,
-      "category": "model",
-      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -523,25 +531,10 @@
     {
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "publishedAt": "2026-12-03T15:22:46-05:00",
+      "publishedAt": "2026-12-04T12:44:43-05:00",
       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
       "source": "The Verge AI",
       "id": "868471174b",
-      "relevance": 34,
-      "category": "model",
-      "tags": [
-        "OpenAI"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "publishedAt": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "source": "OpenAI News",
-      "id": "574d73863e",
       "relevance": 34,
       "category": "model",
       "tags": [
@@ -564,6 +557,19 @@
       "summaryZh": ""
     },
     {
+      "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+      "url": "https://36kr.com/p/4098629352489990?f=rss",
+      "publishedAt": "",
+      "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生�� TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻) 英伟达向部分员工发",
+      "source": "36氪",
+      "id": "5501559500",
+      "relevance": 33,
+      "category": "embodied",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "独家｜字节Seed首次分享大模型技术思考和路线",
       "url": "https://36kr.com/p/4096279477109254?f=rss",
       "publishedAt": "",
@@ -572,6 +578,34 @@
       "id": "a675513bad",
       "relevance": 33,
       "category": "company",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "publishedAt": "2026-12-04T20:35:27+00:00",
+      "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 50 # Comments: 21",
+      "source": "Hacker News",
+      "id": "1630ce80ae",
+      "relevance": 31,
+      "category": "rank",
+      "tags": [
+        "Artificial Analysis"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-05T11:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "3235dcbe75",
+      "relevance": 30,
+      "category": "model",
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
@@ -590,30 +624,77 @@
       "summaryZh": ""
     },
     {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "publishedAt": "2026-12-03T20:30:54+00:00",
-      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 346 # Comments: 74",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "publishedAt": "2026-12-05T01:56:13+00:00",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 117 # Comments: 69",
       "source": "Hacker News",
-      "id": "68bf163bba",
-      "relevance": 30,
+      "id": "adf0b0fa9e",
+      "relevance": 28,
       "category": "model",
       "tags": [
-        "DeepSeek"
+        "OpenAI"
       ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
-      "url": "http://www.geekpark.net/news/374758",
-      "publishedAt": "2026-12-02T08:26:51+08:00",
-      "summary": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。 Kyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera CPU，通过 NVLink 技术互联，组成统一的加速计算系统。 搭载该系统的轨道数据中心将集成至 SpaceX 卫星，部署于近地轨道，完全依靠太阳能供电。为适应太空环境，该系统采用紧凑型无缆线设计，具备抗辐射及单粒子翻转恢复能力，并使用低放气材料。（来源：IT 之家） 亚马逊发布开放权重模型 Ergo 及新一代 AI 芯片 亚马逊在年度云计算大会上发布开放权重 AI 模型 Ergo，同时推出专为 AI 推理任务设计的",
-      "source": "极客公园",
-      "id": "ec487682de",
-      "relevance": 30,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "publishedAt": "2026-12-05T00:32:42+00:00",
+      "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 323 # Comments: 137",
+      "source": "Hacker News",
+      "id": "f85323e6db",
+      "relevance": 28,
       "category": "model",
-      "tags": [],
+      "tags": [
+        "OpenAI"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "publishedAt": "2026-12-05T00:14:47+00:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch AI",
+      "id": "dde2fffd59",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "OpenAI"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "publishedAt": "2026-12-04T22:01:24+00:00",
+      "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 116 # Comments: 16",
+      "source": "Hacker News",
+      "id": "a936d5da86",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "OpenAI"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "publishedAt": "2026-12-04T21:02:42+00:00",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch AI",
+      "id": "a37aed59ac",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "OpenAI"
+      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -633,16 +714,16 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "publishedAt": "2026-12-04T04:14:12+00:00",
-      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 241 # Comments: 200",
-      "source": "Hacker News",
-      "id": "0f95fa92ee",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "OpenAI News",
+      "id": "6c7d117aaa",
       "relevance": 28,
-      "category": "model",
+      "category": "aitools",
       "tags": [
-        "OpenAI"
+        "Codex"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -688,51 +769,6 @@
       "category": "model",
       "tags": [
         "Gemini"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "source": "OpenAI News",
-      "id": "257bab04e1",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "OpenAI"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "source": "OpenAI News",
-      "id": "472e764eb8",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "ChatGPT"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "publishedAt": "2026-12-01T19:17:08+00:00",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "source": "Ars Technica AI",
-      "id": "181ebe261a",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Anthropic"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -792,6 +828,19 @@
       "summaryZh": ""
     },
     {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "OpenAI News",
+      "id": "9d20888656",
+      "relevance": 26,
+      "category": "model",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
       "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
       "publishedAt": "2026-12-03T16:08:06-05:00",
@@ -816,60 +865,6 @@
       "tags": [
         "Agent"
       ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Honeypots that hack the hacking agent back",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "publishedAt": "2026-12-03T21:20:34+00:00",
-      "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 105 # Comments: 27",
-      "source": "Hacker News",
-      "id": "225bb71a6b",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "没人喜欢Copilot 但微软仍将把它塞进Windows 11任务栏搜索",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589060.htm",
-      "publishedAt": "2026-12-03T06:16:24+00:00",
-      "summary": "“Ask Copilot”实验性任务栏于2025年10月31日向测试者推送，顾名思义，其设想是打造一个独立的任务栏体验，让用户可以直接与Copilot对话。微软在2026年8月暂停Ask Copilot以吸收用户反馈时，一些用户曾希望这是任务栏上最后一次看到Copilot。但事实显然并非如此。在Ignite 2026大会上，微软确认Copilot终究会回归，不过这次它将被整合进新的Windows搜索中，而不是作为一个独立体验存在。值得庆幸的是，只有在用户主动选择加入的情况下，才能在搜索中看到Copilot的回答。 阅读全文",
-      "source": "cnBeta",
-      "id": "b9a29670ab",
-      "relevance": 25,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "publishedAt": "2026-12-02T17:02:00+00:00",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "source": "TechCrunch AI",
-      "id": "63473067b9",
-      "relevance": 25,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
-      "url": "http://www.geekpark.net/news/374751",
-      "publishedAt": "2026-12-01T20:01:09+08:00",
-      "summary": "作者｜ Moonshot 编辑｜郑玄 这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。 第一次体验 LibTV 时，我花了不少时间研究它的无限画布，琢磨不同模型、素材和节点之间如何协作。后来 LibTV 上线了 Agent，我又尝试全程只用自然语言，和 AI 一起做短片。 12 月 1 日，LibTV 正式推出了 APP，这次的 Slogan 是「无限画布，装进口袋！」 下载 APP 后，我没想过要做什么正经的创作项目，反而用手机做了不少抽象的 GTA 二创视频。 这一次，我真的觉得 LibTV「好玩」起来了。 01 做 AI 视频，跟套滤镜一样简单 LibTV APP 提供了两种创作方式：对话创作和无限画布。 对话创作和我们平时使用的 AI 很像。打开一个独立的对话窗口，直接告诉 Agent 想做什么。后续的生成进度、修改意见，都可以在同一个窗口里持续跟进，就像",
-      "source": "极客公园",
-      "id": "5c4e9b8276",
-      "relevance": 25,
-      "category": "model",
-      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -910,36 +905,6 @@
       "category": "model",
       "tags": [
         "豆包"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
-      "url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-03T16:58:13+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "c39be3efc9",
-      "relevance": 22,
-      "category": "agent",
-      "tags": [
-        "MCP"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
-      "url": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-03T16:33:07+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "1a87b9d147",
-      "relevance": 22,
-      "category": "rank",
-      "tags": [
-        "SOTA"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -995,6 +960,19 @@
       "tags": [
         "招募"
       ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
+      "url": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
+      "publishedAt": "2026-12-04T17:35:00+08:00",
+      "summary": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨 周蕾 编辑丨岑 峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该计划已在阶跃开放平台「阶跃科研助力计划」官网（https://platform.stepfun.com/stepthesis）正式上线并开放申请。 根据官方介绍，AI 正逐步进入科研工作的更多环节，从数据整理、仿真搭建、文献梳理，到参与实验计算和复杂科研任务等。 比如阶跃列举出的这四类场景，一定程度上代表了科研中那些最消耗时间和精力，但必不可少的基础工作： 一是构建科研数据分析系统。把模型接入课题组的数据平台",
+      "source": "雷峰网",
+      "id": "479ad3fb48",
+      "relevance": 21,
+      "category": "model",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -1070,19 +1048,6 @@
       "summary": "据美国消费者新闻与商业频道（CNBC）查阅的文件显示，英伟达的人工智能芯片曾被用于训练一颗伊朗拥有的中国长光卫星的人工智能系统，而该系统随后被用于瞄准中东地区的美军基地。 阅读全文",
       "source": "cnBeta",
       "id": "413d2be64e",
-      "relevance": 21,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "英伟达CEO黄仁勋将赴参议院银行委员会作证 承诺彻查芯片转运风波",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589064.htm",
-      "publishedAt": "2026-12-03T06:27:51+00:00",
-      "summary": "英伟达首席执行官黄仁勋计划于周四出席美国参议院银行委员会的公开听证会，就公司先进人工智能芯片是否被转运至中国一事接受质询。根据事先准备的开场陈述，黄仁勋将表示，英伟达并未在知情情况下向任何他相信正在或将会把芯片转运至中国的客户出售受限制的芯片，其中包括总部位于新加坡的Megaspeed公司。 阅读全文",
-      "source": "cnBeta",
-      "id": "ac9a39f359",
       "relevance": 21,
       "category": "company",
       "tags": [],
@@ -1263,7 +1228,7 @@
         "DeepSeek",
         "深度求索"
       ],
-      "todayCount": 5
+      "todayCount": 4
     },
     {
       "id": "glm",
@@ -1591,8 +1556,8 @@
   "repos": [
     {
       "name": "alesha-pro/llm.asm",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
-      "stars": 5683,
+      "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
+      "stars": 5869,
       "language": "Assembly",
       "url": "https://github.com/alesha-pro/llm.asm",
       "topic": "llm"
@@ -1600,7 +1565,7 @@
     {
       "name": "pierridotite/mobile-agent-testers",
       "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and An",
-      "stars": 3479,
+      "stars": 3524,
       "language": "Python",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "topic": "llm"
@@ -1608,7 +1573,7 @@
     {
       "name": "sybil-solutions/inference-optimisation-skill",
       "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any ",
-      "stars": 3212,
+      "stars": 3229,
       "language": "Python",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "topic": "llm"
@@ -1616,23 +1581,23 @@
     {
       "name": "sous-labs/songe",
       "desc": "A training engine for your local model, using your idle compute",
-      "stars": 1265,
+      "stars": 1270,
       "language": "Python",
       "url": "https://github.com/sous-labs/songe",
       "topic": "llm"
     },
     {
-      "name": "mankidev/antialgorithm",
-      "desc": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, ",
-      "stars": 1211,
+      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot s",
+      "stars": 573,
       "language": "Python",
-      "url": "https://github.com/mankidev/antialgorithm",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "topic": "llm"
     },
     {
       "name": "google-deepmind/robotics-antigravity-plugin",
       "desc": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-      "stars": 514,
+      "stars": 515,
       "language": "Python",
       "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
       "topic": "robotics"
@@ -1640,7 +1605,7 @@
     {
       "name": "wzc520pyfm/open-intelligent-ui",
       "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-      "stars": 281,
+      "stars": 314,
       "language": "TypeScript",
       "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
       "topic": "agent"
@@ -1648,7 +1613,7 @@
     {
       "name": "eust-w/open-robotics-plugin",
       "desc": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI",
-      "stars": 277,
+      "stars": 286,
       "language": "Python",
       "url": "https://github.com/eust-w/open-robotics-plugin",
       "topic": "robotics"
@@ -1658,7 +1623,7 @@
     {
       "name": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": 350,
+      "stars": 387,
       "language": "Jupyter Notebook",
       "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
     },
@@ -1679,7 +1644,7 @@
     {
       "name": "theNetworkChuck/gitea-guide",
       "desc": "Companion guide to NetworkChuck's self-hosted GitHub (Gitea) video: install, push your code, connect AI agents, mirror t",
-      "stars": 18,
+      "stars": 19,
       "language": "",
       "url": "https://github.com/theNetworkChuck/gitea-guide"
     },
