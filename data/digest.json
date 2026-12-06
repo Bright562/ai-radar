@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T12:32:19+08:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T12:05:23+08:00",
   "generator": "ai-radar pipeline 0.2 (zero-token)",
   "stats": {
-    "fetched": 1926,
-    "kept": 74,
-    "droppedIrrelevant": 254,
+    "fetched": 1927,
+    "kept": 59,
+    "droppedIrrelevant": 262,
     "droppedBlacklist": 0,
-    "droppedOld": 1597,
+    "droppedOld": 1605,
     "droppedDuplicate": 1,
     "sourcesOk": 16,
     "sourcesFailed": 1,
@@ -18,6 +18,38 @@
     "translated": 0
   },
   "news": [
+    {
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-06T11:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "00b0deb384",
+      "relevance": 100,
+      "category": "model",
+      "tags": [
+        "Gemini",
+        "DeepMind"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "url": "http://www.geekpark.net/news/374935",
+      "publishedAt": "2026-12-05T16:38:28+08:00",
+      "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？ 过去两年，几乎所有用上 AI 的团队都卡在了类似的环节：给员工配上了各类个人 AI 工具（Codex、Workbuddy 等），",
+      "source": "极客公园",
+      "id": "13deec5311",
+      "relevance": 100,
+      "category": "model",
+      "tags": [
+        "豆包",
+        "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
     {
       "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
       "url": "http://www.geekpark.net/news/374873",
@@ -30,23 +62,6 @@
       "tags": [
         "ChatGPT",
         "DeepSeek"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "DeepSeek、Kimi、GLM，跑在了欧美机房",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589108.htm",
-      "publishedAt": "2026-12-03T08:36:37+00:00",
-      "summary": "当地时间12月2日，据模型聚合平台OpenRouter官方博客报道，中国开源模型又多了几条出海通道。截至11月8日，DeepSeek、Kimi、GLM、MiniMax等实验室的九款模型已在多国服务商的机房里运行，其中七款在境外有承诺零数据保留的入口，海外客户可以就近调用，数据不必传回中国。智谱的GLM 5.3和GLM 5.3 Flash同时进入美国和欧洲两份区域清单，DeepSeek V4.1 Flash只进了美国清单。 阅读全文",
-      "source": "cnBeta",
-      "id": "fff0d6733f",
-      "relevance": 99,
-      "category": "model",
-      "tags": [
-        "DeepSeek",
-        "Kimi",
-        "GLM"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -101,21 +116,6 @@
       "summaryZh": ""
     },
     {
-      "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
-      "url": "https://36kr.com/p/4097308810003457?f=rss",
-      "publishedAt": "",
-      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2900字，建议阅读7分钟 硬氪获悉，北京维泛智能科技有限公司（以下简称“维泛智能”）近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。 维泛智能成立于2025年5月，孵化自北京大学类脑芯片实验室（PAICORE Lab），专注于具身智能“大小脑”融合芯片研发，致力于打造全国产化的机器人核心计算方案。 联合创始人殷积磊毕业于北京大学，拥有超过20年半导体行业经验，曾任知存科技COO兼研发副总裁，以及IBM、GlobalFoundries芯片研发总监，并曾在MTK、VIA等企业从事芯片研发工作。团队核心成员来自IBM、华为、腾讯等企业。 殷积磊向硬氪介绍，目前，机器人计算系统普遍采用“大脑+小脑”的分层架构。大脑主要负责环境感知、视觉理解和任",
-      "source": "36氪",
-      "id": "e3eb6b2fdd",
-      "relevance": 65,
-      "category": "embodied",
-      "tags": [
-        "具身智能"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
       "url": "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html",
       "publishedAt": "2026-12-04T11:30:00+08:00",
@@ -129,12 +129,12 @@
       "summaryZh": ""
     },
     {
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "url": "https://www.qbitai.com/2026/12/514888.html",
-      "publishedAt": "2026-12-04T01:39:44+00:00",
-      "summary": "让认知与“感知行动”高效协作",
-      "source": "量子位",
-      "id": "490cd42427",
+      "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+      "url": "https://36kr.com/p/4097714827166729?f=rss",
+      "publishedAt": "",
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。 从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。 鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数据、模型、技能、机器人本体的全栈体系，并以自研的Lumos NexCore为核心，推动机器人技能摆脱单点定制开发的模式，走向标准化生产、持续迭代进化与规模化落地。 Lumos NexCore，面向产业具",
+      "source": "36氪",
+      "id": "3029344064",
       "relevance": 63,
       "category": "embodied",
       "tags": [
@@ -155,6 +155,54 @@
       "tags": [
         "Gemini",
         "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch AI",
+      "id": "03ab832ce1",
+      "relevance": 56,
+      "category": "model",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": "2026-12-05T17:22:31+00:00",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 967 # Comments: 692",
+      "source": "Hacker News",
+      "id": "e60e38ec0b",
+      "relevance": 56,
+      "category": "model",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "publishedAt": "2026-12-05T14:52:40-05:00",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "source": "The Verge AI",
+      "id": "aa094c6772",
+      "relevance": 56,
+      "category": "model",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -191,33 +239,16 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "publishedAt": "2026-12-03T02:10:36+00:00",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "source": "TechCrunch AI",
-      "id": "c3f4a4d6dd",
-      "relevance": 56,
-      "category": "model",
+      "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589474.htm",
+      "publishedAt": "2026-12-05T14:09:01+00:00",
+      "summary": "在OpenAI推出ChatGPT并引爆人工智能热潮四年后，这项技术并未像一些人担心的那样导致美国就业市场大规模萎缩。但它确实在劳动力市场引发了无数较小的变化。 企业改变了招聘时看重的素质。求职者正在以不同方式思考如何脱颖而出 。员工也可以因为AI机器人自动处理琐碎任务而以不同方式度过每一天。 阅读全文",
+      "source": "cnBeta",
+      "id": "da4612173b",
+      "relevance": 52,
+      "category": "job",
       "tags": [
-        "OpenAI",
-        "Cursor"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
-      "url": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-03T01:46:47+00:00",
-      "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "1890d6820e",
-      "relevance": 56,
-      "category": "model",
-      "tags": [
-        "OpenAI",
-        "ChatGPT"
+        "岗位"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -236,18 +267,15 @@
       "summaryZh": ""
     },
     {
-      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-03T21:47:44+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "430e96c46d",
-      "relevance": 50,
-      "category": "agent",
-      "tags": [
-        "智能体",
-        "多智能体"
-      ],
+      "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+      "url": "http://www.geekpark.net/news/374941",
+      "publishedAt": "2026-12-06T08:38:58+08:00",
+      "summary": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法中存在漏洞。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 Anthropic 和 OpenAI 立即将这些问题报告给了美国政府，此后一直与他们密切合作，并就哪些信息需要公开以及何时公开进行了深入讨论，同时强调必须谨慎且迅速地采取行动。美国政府在 12 月 2 日的公告",
+      "source": "极客公园",
+      "id": "76a4102b50",
+      "relevance": 49,
+      "category": "model",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -262,6 +290,21 @@
       "category": "agent",
       "tags": [
         "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI、Anthropic罕见联手官宣：未发布的AI模型发现互联网密码学弱点",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589498.htm",
+      "publishedAt": "2026-12-05T23:26:32+00:00",
+      "summary": "未发布的 AI 模型发现互联网密码体系底层数学弱点，具体成果暂不公开，已秘密通报美国政府。OpenAI 和 Anthropic 罕见地发布了一份联合声明。过去几个月，在测试尚未公开发布的 AI 模型时，双方研究人员分别发现了保护互联网安全的部分密码技术存在弱点。 而且，这些问题出在密码学赖以建立的底层数学原理上。 阅读全文",
+      "source": "cnBeta",
+      "id": "bfdb50fccd",
+      "relevance": 45,
+      "category": "model",
+      "tags": [
+        "OpenAI"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -295,6 +338,21 @@
       "summaryZh": ""
     },
     {
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-06T10:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "f791f5170d",
+      "relevance": 40,
+      "category": "agent",
+      "tags": [
+        "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
       "url": "http://www.geekpark.net/news/374930",
       "publishedAt": "2026-12-05T08:10:10+08:00",
@@ -305,22 +363,6 @@
       "category": "agent",
       "tags": [
         "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "publishedAt": "2026-12-05T01:02:50+00:00",
-      "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 8 # Comments: 1",
-      "source": "Hacker News",
-      "id": "bcd077b20f",
-      "relevance": 40,
-      "category": "rank",
-      "tags": [
-        "benchmark",
-        "Benchmark"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -341,22 +383,6 @@
       "summaryZh": ""
     },
     {
-      "title": "The spectrum between coding and vibe coding",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "publishedAt": "2026-12-04T16:33:53+00:00",
-      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 167 # Comments: 102",
-      "source": "Hacker News",
-      "id": "d004d5b27e",
-      "relevance": 40,
-      "category": "aitools",
-      "tags": [
-        " vibe coding",
-        "Vibe Coding"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "Qwen4-35B-A3B 正式发布 可在个人电脑本地运行",
       "url": "https://www.cnbeta.com.tw/articles/tech/1589292.htm",
       "publishedAt": "2026-12-04T06:52:09+00:00",
@@ -366,51 +392,6 @@
       "relevance": 40,
       "category": "model",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "url": "https://www.qbitai.com/2026/12/514926.html",
-      "publishedAt": "2026-12-04T03:57:24+00:00",
-      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-      "source": "量子位",
-      "id": "def8fc7d9b",
-      "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
-      "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-03T18:34:15+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "c382e73c4f",
-      "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "publishedAt": "2026-12-03T12:50:09-05:00",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-      "source": "The Verge AI",
-      "id": "016489a39a",
-      "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -425,21 +406,6 @@
       "category": "model",
       "tags": [
         "OpenAI"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "publishedAt": "2026-12-04T18:03:19+00:00",
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 330 # Comments: 187",
-      "source": "Hacker News",
-      "id": "977b13d55e",
-      "relevance": 39,
-      "category": "model",
-      "tags": [
-        "Claude"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -514,21 +480,6 @@
       "summaryZh": ""
     },
     {
-      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
-      "url": "http://www.geekpark.net/news/374816",
-      "publishedAt": "2026-12-03T08:49:32+08:00",
-      "summary": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。 根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。 报道同时指出，本次开放的是推理框架，并非可直接上线的完整服务产品。开发者若要向终端用户提供在线服务，仍需自行补齐服务编排等组件；当前版本支持的模型和硬件范围也有限。（来源：TechWeb） 据悉 Meta 接近达成协议 拟",
-      "source": "极客公园",
-      "id": "5a57552c17",
-      "relevance": 35,
-      "category": "model",
-      "tags": [
-        "DeepSeek"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "publishedAt": "2026-12-04T12:44:43-05:00",
@@ -544,56 +495,15 @@
       "summaryZh": ""
     },
     {
-      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-      "url": "https://www.qbitai.com/2026/12/514914.html",
-      "publishedAt": "2026-12-04T03:23:36+00:00",
-      "summary": "许华哲创业最新交卷",
-      "source": "量子位",
-      "id": "e374fecbba",
-      "relevance": 33,
-      "category": "embodied",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
       "url": "https://36kr.com/p/4098629352489990?f=rss",
       "publishedAt": "",
-      "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生�� TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻) 英伟达向部分员工发",
+      "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻) 英伟达向部分员工发放",
       "source": "36氪",
       "id": "5501559500",
       "relevance": 33,
       "category": "embodied",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "独家｜字节Seed首次分享大模型技术思考和路线",
-      "url": "https://36kr.com/p/4096279477109254?f=rss",
-      "publishedAt": "",
-      "summary": "文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。 朱文佳说，坚持自研也有风险，如果技术掉队或做不到领先，公司也可能陷入非常被动的境地，或者付出沉重的代价，但“AGI发展还在序幕阶段，如果现在选择走捷径拿结果，很难接近智能上限。” “无论如何，我们希望字节是一家有信念和勇气的公司。”他说。 在这次分享中，朱文佳还解释了字节为何不投资外部通用大模型公司、全力押注Scaling，怎么探索AI的下一步发展，以及怎样打造适合AGI的组织环境等。 这是Seed成立以来",
-      "source": "36氪",
-      "id": "a675513bad",
-      "relevance": 33,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "url": "https://artificialanalysis.ai/models/minimax-m4",
-      "publishedAt": "2026-12-04T20:35:27+00:00",
-      "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 50 # Comments: 21",
-      "source": "Hacker News",
-      "id": "1630ce80ae",
-      "relevance": 31,
-      "category": "rank",
-      "tags": [
-        "Artificial Analysis"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -624,31 +534,31 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "publishedAt": "2026-12-05T01:56:13+00:00",
-      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 117 # Comments: 69",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "publishedAt": "2026-12-06T00:06:27+00:00",
+      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 23 # Comments: 14",
       "source": "Hacker News",
-      "id": "adf0b0fa9e",
+      "id": "65c3db1781",
       "relevance": 28,
       "category": "model",
       "tags": [
-        "OpenAI"
+        "Claude"
       ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "publishedAt": "2026-12-05T00:32:42+00:00",
-      "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 323 # Comments: 137",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "publishedAt": "2026-12-05T23:13:03+00:00",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 73 # Comments: 18",
       "source": "Hacker News",
-      "id": "f85323e6db",
+      "id": "4067f4c792",
       "relevance": 28,
       "category": "model",
       "tags": [
-        "OpenAI"
+        "Claude"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -669,21 +579,6 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "publishedAt": "2026-12-04T22:01:24+00:00",
-      "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 116 # Comments: 16",
-      "source": "Hacker News",
-      "id": "a936d5da86",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "OpenAI"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "publishedAt": "2026-12-04T21:02:42+00:00",
@@ -694,21 +589,6 @@
       "category": "model",
       "tags": [
         "OpenAI"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "url": "https://www.qbitai.com/2026/12/515018.html",
-      "publishedAt": "2026-12-04T06:37:47+00:00",
-      "summary": "",
-      "source": "量子位",
-      "id": "520a950a4b",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Grok"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -759,21 +639,6 @@
       "summaryZh": ""
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "publishedAt": "2026-12-02T19:21:36+00:00",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "source": "Ars Technica AI",
-      "id": "291160505e",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Gemini"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "马斯克谈机器人竞争最大对手：放眼全球，都在中国",
       "url": "https://www.cnbeta.com.tw/articles/tech/1589316.htm",
       "publishedAt": "2026-12-04T07:28:39+00:00",
@@ -796,21 +661,6 @@
       "relevance": 27,
       "category": "company",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
-      "url": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-03T01:00:50+00:00",
-      "summary": "戴字节眼镜，看 Seedance 短剧 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "7c6da2666f",
-      "relevance": 27,
-      "category": "model",
-      "tags": [
-        "豆包"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -854,6 +704,49 @@
       "summaryZh": ""
     },
     {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "publishedAt": "2026-12-06T00:06:28+00:00",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 160 # Comments: 50",
+      "source": "Hacker News",
+      "id": "25ccf90f4c",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+      "url": "http://www.geekpark.net/news/374938",
+      "publishedAt": "2026-12-05T22:16:46+08:00",
+      "summary": "作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？ 过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，再到全景相机对取景方式的改变，影像厂商不断降低专业摄影的技术门槛。 但 AI 的出现，让影像行业开始重新审视一个更基础的问题： 人为什么需要记录，以及记录下来的东西，还能产生怎样的价值 ？ 影像所承载的信息正在发生变化。一张照片保存的是某个瞬间，一段视频保存的是一段时间内特定视角下发生的事情，而空间影像则有机会更完整地保留一段真实的时空。 当这些信息进一步成为 AI 理解物理世界和个人生活的上下文，影像的使用对象也将从人延伸至 AI Agent。 技术的变化，同样在重塑影像行业的商业逻辑。 对于",
+      "source": "极客公园",
+      "id": "adf38e11dc",
+      "relevance": 25,
+      "category": "model",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "url": "http://www.geekpark.net/news/374937",
+      "publishedAt": "2026-12-05T16:44:58+08:00",
+      "summary": "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。 在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者不再需要先购买服务器、建设机房、配置存储，就能获得过去只有大型企业才有能力建设的 IT 资源。 也是自此，人类的软件开发，正式迈入了云服务的时代。 到了 20 年后的 2026 年，一手开创了云服务的亚马逊云科技，决定再次改变软件开发的范式。 在今年的亚马逊云科技 re:Invent 上，亚马逊云科技几乎重新审视重构了一遍自己的整个技术栈：从开发工具、数据库、数据分析，到模型推理、计算芯片、安全治理，甚至企业的软件采购流程。 所有的变革",
+      "source": "极客公园",
+      "id": "dd9acfd3ec",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
       "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
       "publishedAt": "2026-12-04T15:17:03+00:00",
@@ -882,84 +775,15 @@
       "summaryZh": ""
     },
     {
-      "title": "Google推出Pillowfort 几分钟内即可创作可玩的2D和3D游戏",
-      "url": "https://www.cnbeta.com.tw/articles/game/1589202.htm",
-      "publishedAt": "2026-12-03T18:04:35+00:00",
-      "summary": "过去几年，大语言模型深刻改变了软件开发行业。从最初的简单代码补全，到如今AI智能体能够从零开发完整应用，技术进步有目共睹。然而在游戏开发领域，生成式AI的影响相对有限，其应用大多集中在生成素材、编写代码和加速现有开发流程上。 阅读全文",
+      "title": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589420.htm",
+      "publishedAt": "2026-12-05T06:57:15+00:00",
+      "summary": "渣打银行下调2027至2030年比特币价格预期，称AI与量子计算带来持仓风险 渣打银行将其2027年至2030年的比特币价格预测下调一半，理由是人工智能与量子计算的发展速度超出预期，会对比特币持仓构成风险。 阅读全文",
       "source": "cnBeta",
-      "id": "6cd2828d06",
-      "relevance": 23,
-      "category": "agent",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "url": "https://www.qbitai.com/2026/12/514978.html",
-      "publishedAt": "2026-12-04T06:30:35+00:00",
-      "summary": "全组共用一个AI同事，超丝滑！",
-      "source": "量子位",
-      "id": "4e882dc0d9",
-      "relevance": 22,
-      "category": "model",
-      "tags": [
-        "豆包"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic密码学研究成果为何令加密专家心生恐慌",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589152.htm",
-      "publishedAt": "2026-12-03T10:15:03+00:00",
-      "summary": "近几周，OpenAI 与 Anthropic 接连传出数学突破，剧情如同悬疑电影《利刃出鞘》。先是一系列线索：研究人员在社交媒体模糊发文，称已经看到相关研究结果；密码学教授们纷纷发出警示讨论。随后，这两家主要竞争对手对外披露：它们的模型找到了办法，攻克了困扰学界数十年的难题；而这些难题的计算难度，正是互联网加密体系的根基。 阅读全文",
-      "source": "cnBeta",
-      "id": "6c41098ea5",
-      "relevance": 22,
+      "id": "2c67fa5066",
+      "relevance": 21,
       "category": "model",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-      "url": "https://sspai.com/post/119930",
-      "publishedAt": "2026-12-03T07:35:33+08:00",
-      "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文",
-      "source": "少数派",
-      "id": "f4b90ed7f0",
-      "relevance": 22,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "source": "OpenAI News",
-      "id": "97eeb16efc",
-      "relevance": 22,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "不止看资讯，更要看懂市场｜36氪企业全情报社群招募中",
-      "url": "https://36kr.com/p/4097288074249218?f=rss",
-      "publishedAt": "",
-      "summary": "市场信息瞬息万变，企业动态、行业变化、政策消息、热点事件……每天都有大量信息值得关注。 但真正有价值的，不只是看到信息，而是能及时获取重要动态，从海量资讯中找到值得关注的线索。 为此，36氪「企业全情报」开放社群招募，邀请关注企业发展、行业趋势和资本市场的朋友加入，一起获取市场信息、交流行业观点。 一、36氪企业全情报：让重要信息及时触达 36氪联合红麦聚信打造「企业全情报」，依托多年大数据积累，7×24小时追踪全网信息，覆盖权威媒体、社交平台、行业论坛等多个信息渠道。 围绕企业动态、行业舆情、市场资讯等核心内容，帮助用户及时了解企业变化与市场热点。 无论是关注上市公司动态、跟踪行业趋势，还是寻找投资研究线索，都能更高效地获取所需信息。 二、加入社群，你能获得什么？ 1. 每日市场资讯，及时掌握重要动态 社群持续分享每日A股早报及重点市场资讯，结合AI辅助整理，帮助大家快速了解市场热点、重",
-      "source": "36氪",
-      "id": "5328e85937",
-      "relevance": 22,
-      "category": "job",
-      "tags": [
-        "招募"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -1040,45 +864,6 @@
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
-    },
-    {
-      "title": "英伟达芯片曾被用于训练一颗被出售给伊朗的中国长光卫星AI系统",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1589188.htm",
-      "publishedAt": "2026-12-03T14:26:26+00:00",
-      "summary": "据美国消费者新闻与商业频道（CNBC）查阅的文件显示，英伟达的人工智能芯片曾被用于训练一颗伊朗拥有的中国长光卫星的人工智能系统，而该系统随后被用于瞄准中东地区的美军基地。 阅读全文",
-      "source": "cnBeta",
-      "id": "413d2be64e",
-      "relevance": 21,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
-      "url": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-03T00:08:57+00:00",
-      "summary": "· 三星否认设备体验部门拟裁员约一万人 · 张雪机车公布员工年货与年终奖，年终奖预计人均 1.5 万元 · 小红书将整治操纵「点点」推荐，涉事品牌可能被限制展示 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "be811e8958",
-      "relevance": 21,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "publishedAt": "2026-12-02T20:46:53+00:00",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "source": "TechCrunch AI",
-      "id": "757b735753",
-      "relevance": 21,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
     }
   ],
   "models": [
@@ -1115,7 +900,7 @@
         "OpenAI",
         "ChatGPT"
       ],
-      "todayCount": 14
+      "todayCount": 12
     },
     {
       "id": "gemini",
@@ -1163,7 +948,7 @@
         "Claude",
         "Anthropic"
       ],
-      "todayCount": 6
+      "todayCount": 10
     },
     {
       "id": "grok",
@@ -1192,7 +977,7 @@
         "Grok",
         "xAI"
       ],
-      "todayCount": 1
+      "todayCount": 0
     },
     {
       "id": "deepseek",
@@ -1228,7 +1013,7 @@
         "DeepSeek",
         "深度求索"
       ],
-      "todayCount": 4
+      "todayCount": 2
     },
     {
       "id": "glm",
@@ -1262,7 +1047,7 @@
         "智谱",
         "GLM"
       ],
-      "todayCount": 1
+      "todayCount": 0
     },
     {
       "id": "kimi",
@@ -1297,7 +1082,7 @@
         "Kimi",
         "月之暗面"
       ],
-      "todayCount": 1
+      "todayCount": 0
     },
     {
       "id": "qwen",
@@ -1557,7 +1342,7 @@
     {
       "name": "alesha-pro/llm.asm",
       "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
-      "stars": 5869,
+      "stars": 6156,
       "language": "Assembly",
       "url": "https://github.com/alesha-pro/llm.asm",
       "topic": "llm"
@@ -1565,7 +1350,7 @@
     {
       "name": "pierridotite/mobile-agent-testers",
       "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and An",
-      "stars": 3524,
+      "stars": 3721,
       "language": "Python",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "topic": "llm"
@@ -1573,7 +1358,7 @@
     {
       "name": "sybil-solutions/inference-optimisation-skill",
       "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any ",
-      "stars": 3229,
+      "stars": 3253,
       "language": "Python",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "topic": "llm"
@@ -1581,23 +1366,23 @@
     {
       "name": "sous-labs/songe",
       "desc": "A training engine for your local model, using your idle compute",
-      "stars": 1270,
+      "stars": 1277,
       "language": "Python",
       "url": "https://github.com/sous-labs/songe",
       "topic": "llm"
     },
     {
-      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot s",
-      "stars": 573,
-      "language": "Python",
-      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-c",
+      "stars": 1123,
+      "language": "",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
       "topic": "llm"
     },
     {
       "name": "google-deepmind/robotics-antigravity-plugin",
       "desc": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-      "stars": 515,
+      "stars": 520,
       "language": "Python",
       "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
       "topic": "robotics"
@@ -1605,7 +1390,7 @@
     {
       "name": "wzc520pyfm/open-intelligent-ui",
       "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-      "stars": 314,
+      "stars": 360,
       "language": "TypeScript",
       "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
       "topic": "agent"
@@ -1613,7 +1398,7 @@
     {
       "name": "eust-w/open-robotics-plugin",
       "desc": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI",
-      "stars": 286,
+      "stars": 290,
       "language": "Python",
       "url": "https://github.com/eust-w/open-robotics-plugin",
       "topic": "robotics"
@@ -1623,7 +1408,7 @@
     {
       "name": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": 387,
+      "stars": 440,
       "language": "Jupyter Notebook",
       "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
     },
@@ -1651,7 +1436,7 @@
     {
       "name": "Blue0w/VLA-Step-by-Step",
       "desc": "🤖 从零手搭自己的 VLA（视觉-语言-动作）模型！面向非 AI 专业人士的具身智能动手教程：图解原理 + 模块化 PyTorch 代码 + 免费 Colab CPU 实验，最终在 LIBERO 仿真中完成红杯语言条件抓取与闭环评估。| B",
-      "stars": 14,
+      "stars": 15,
       "language": "Python",
       "url": "https://github.com/Blue0w/VLA-Step-by-Step"
     }
