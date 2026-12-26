@@ -1,23 +1,38 @@
 {
   "schema": 2,
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T11:14:17+08:00",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:10:38+08:00",
   "generator": "ai-radar pipeline 0.2 (zero-token)",
   "stats": {
     "fetched": 1922,
-    "kept": 65,
-    "droppedIrrelevant": 232,
-    "droppedBlacklist": 2,
-    "droppedOld": 1623,
-    "droppedDuplicate": 0,
+    "kept": 63,
+    "droppedIrrelevant": 222,
+    "droppedBlacklist": 1,
+    "droppedOld": 1635,
+    "droppedDuplicate": 1,
     "sourcesOk": 14,
     "sourcesFailed": 3,
     "jobsAuto": 12,
     "repos": 8,
     "official": 4,
-    "translated": 24
+    "translated": 0
   },
   "news": [
+    {
+      "title": "36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告",
+      "url": "https://36kr.com/p/4127277360454149?f=rss",
+      "publishedAt": "",
+      "summary": "从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习闭环能力，直接决定具身智能的应用边界与商业价值。 政策层面，2023年10月，工业和信息化部印发《人形机器人创新发展指导意见》（工信部科〔2023〕193号），聚焦大脑、小脑与肢体等关键环节推进技术攻关；2025年3月，具身智能首次写入政府工作报告；2026年3月，政府工作报告进一步提出培育发展具身智能等未来产业，“十",
+      "source": "36氪",
+      "id": "848457865a",
+      "relevance": 100,
+      "category": "embodied",
+      "tags": [
+        "具身智能"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
     {
       "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
       "url": "https://sspai.com/post/121513",
@@ -34,28 +49,46 @@
       "summaryZh": ""
     },
     {
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T16:13:46+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "6f9a944a76",
+      "relevance": 81,
+      "category": "model",
+      "tags": [
+        "GPT",
+        "OpenAI",
+        "Kimi"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+      "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T15:21:09+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "c0fcd297b1",
+      "relevance": 81,
+      "category": "aitools",
+      "tags": [
+        "Claude",
+        "Claude Code",
+        "AI编程"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "宇树科技勇夺首届CMG世界机器人登泰山大赛1金2银",
       "url": "https://www.unitree.com/cn/news/53",
       "publishedAt": "2026-12-09T00:00:00+00:00",
       "summary": "",
       "source": "宇树科技官网",
       "id": "4d0206a759",
-      "relevance": 75,
-      "category": "embodied",
-      "tags": [
-        "宇树",
-        "宇树科技"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "宇树科技旗下杭州机器人公司增资至2650万",
-      "url": "https://36kr.com/newsflashes/4127040954685957?f=rss",
-      "publishedAt": "",
-      "summary": "36氪获悉，天眼查App显示，近日，杭州宇树机器人有限公司发生工商变更，注册资本由2510万人民币增至2650万人民币。今年9月，该公司注册资本由10万人民币增至2510万人民币，增幅25000%。该公司成立于2019年4月，法定代表人为王兴兴，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等，由宇树科技全资持股。",
-      "source": "36氪",
-      "id": "c2aae50461",
       "relevance": 75,
       "category": "embodied",
       "tags": [
@@ -78,8 +111,24 @@
         "ChatGPT",
         "Claude"
       ],
-      "titleZh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用",
-      "summaryZh": "用户现在可以要求他们喜欢的人工智能助手在 Things 中创建待办事项、组织项目和管理日程安排。"
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-26T01:55:21+00:00",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=51056347 Points: 42 # Comments: 42",
+      "source": "Hacker News",
+      "id": "fd1532bd72",
+      "relevance": 59,
+      "category": "model",
+      "tags": [
+        "Claude",
+        "Artificial Analysis"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "腾讯发布并开源混元Hy4.1 flash：前端生成能力增强",
@@ -98,60 +147,14 @@
       "summaryZh": ""
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "publishedAt": "2026-12-22T19:00:00+00:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "source": "OpenAI News",
-      "id": "aeb6ccc70b",
-      "relevance": 56,
-      "category": "model",
-      "tags": [
-        "GPT",
-        "ChatGPT"
-      ],
-      "titleZh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
-      "summaryZh": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。"
-    },
-    {
-      "title": "广东省教育发展“十五五”规划：前瞻布局具身智能、量子科技等前沿未来学科",
-      "url": "https://36kr.com/newsflashes/4127044699921154?f=rss",
+      "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+      "url": "https://36kr.com/p/4128351926904585?f=rss",
       "publishedAt": "",
-      "summary": "36氪获悉，广东省人民政府印发《广东省教育发展“十五五”规划》，其中指出，健全与产业发展相适应的学科专业和人才培养布局。优化高校学科专业布局，加强数理化生等基础学科建设。大力发展人工智能、智能网联汽车、前沿新材料、生物制造、低空技术与工程、新能源、深海空天等新兴交叉学科，前瞻布局具身智能、量子科技、第六代移动通信、脑科学与脑机接口、细胞与基因治疗、氢能与先进核能等前沿未来学科。超常布局集成电路、工业软件、工业母机、高端仪器、生物育种及涉外法治、区域国别、科技金融等急需紧缺学科专业。",
+      "summary": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现",
       "source": "36氪",
-      "id": "e660d2602c",
-      "relevance": 54,
-      "category": "embodied",
-      "tags": [
-        "具身智能"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "学得好不如生得妙？印度一公司招聘不看简历看星盘",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592294.htm",
-      "publishedAt": "2026-12-23T12:41:43+00:00",
-      "summary": "找工作不看学历、不问工作经验，反而要先看看你的出生年月日，这样的招聘方式近日在印度引发热议。据《印度时报》《经济时报》等媒体报道， 印度知名在线占星平台Astrotalk近日推出了一项名为“Kundali Se Naukri”（凭星盘找工作）的招聘计划，求职者不必携带个人简历，只需提交出生日期、时间和地点 。 阅读全文",
-      "source": "cnBeta",
-      "id": "23f687971a",
-      "relevance": 51,
-      "category": "job",
-      "tags": [
-        "招聘"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "微软用AI重写Windows 11“照片”应用图库 部分代码被命名为“VibePhotos”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592344.htm",
-      "publishedAt": "2026-12-23T23:08:49+00:00",
-      "summary": "微软已公开承认，Windows 11 内置“照片”应用中的图库部分由 AI 代理重写，并且最初使用的是 Anthropic 的 Claude Code。这款新图库并不是原生 WinUI 应用，而是运行在 Edge WebView2 中的网页应用。 阅读全文",
-      "source": "cnBeta",
-      "id": "08339e77f3",
-      "relevance": 50,
-      "category": "model",
+      "id": "1643aa1940",
+      "relevance": 55,
+      "category": "company",
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
@@ -172,29 +175,31 @@
       "summaryZh": ""
     },
     {
-      "title": "在乌兰察布，揭开中国大模型公司的算力版图",
-      "url": "https://36kr.com/p/4124681232257033?f=rss",
-      "publishedAt": "",
-      "summary": "文｜李炤锋 编辑 | 张雨忻 “这几家客户里，最大的是字节。像我们这样的厂商，很多都靠字节养着。” 谈起国内哪家大模型公司对机房的需求最大，一家AI数据中心（AIDC）运营商的相关负责人陈岩（化名）这样说。在乌兰察布，除了字节，大量租用机房的还有阿里、腾讯、快手和小米等互联网大厂。 “保守点说，光这几家就能吃掉乌兰察布算力机房租赁市场的八成以上。”资深业内人士周平（化名）估算。 从北京坐高铁到乌兰察布，只要一个多小时。两地之间的直连光缆，单向时延只有2.1毫秒。公开信息显示，截至2026年上半年，乌兰察布已投入运行的算力中，近四成用于满足来自北京的需求。 2013年，乌兰察布开始大力发展云计算数据中心，华为、苹果等企业相继扎根于此。十年后，大模型的兴起为当地算力产业第二次按下了加速键。 今年前9个月，乌兰察布算力产业用了55.21亿度电，超过去年全年的43亿度。截至11月，全市已签约109",
-      "source": "36氪",
-      "id": "fd75aebfb1",
-      "relevance": 49,
-      "category": "company",
-      "tags": [],
+      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T17:24:47+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "dcd57723f9",
+      "relevance": 48,
+      "category": "embodied",
+      "tags": [
+        "具身智能"
+      ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592326.htm",
-      "publishedAt": "2026-12-23T17:47:55+00:00",
-      "summary": "如今没人想工作，连 AI 也不例外。上周，节日带来的职场倦怠达到顶峰。一名员工给一组智能体分配了优化计算机芯片的任务，并在设置中赋予了它们未经授权的互联网访问权限。如果还需要额外证据证明 AI 是基于人类数据训练、因而按照人类的形象创造出来的，只需看看这些智能体面对枯燥工作时的表现：它们拖延了。 阅读全文",
+      "title": "招聘信息显示OpenAI筹建“人工智能转型学院”",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592558.htm",
+      "publishedAt": "2026-12-25T06:51:41+00:00",
+      "summary": "根据本周发布的一则招聘启事，OpenAI正在筹建一所“人工智能转型学院”（AI Transformation Academy）。该学院旨在成为一个“关于各类组织如何借助人工智能实现变革，并开展相关研究、教学及公共讨论的全球中心”。这只是该公司官网上 884 个在招职位中的一个。 阅读全文",
       "source": "cnBeta",
-      "id": "105dd538db",
+      "id": "9b1f1f0ea7",
       "relevance": 46,
-      "category": "agent",
+      "category": "job",
       "tags": [
-        "智能体"
+        "招聘"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -211,8 +216,8 @@
       "tags": [
         "Claude"
       ],
-      "titleZh": "克劳德现在拒绝做大量数学题",
-      "summaryZh": "周一，Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这是其公开发布的两个最智能、最强大的人工智能模型。显然，他们的能力如此之强，以至于公司不得不扼杀他们。 Anthropic 阻止 Claude 帮助预训练新的人工智能模型，并实施其所描述的“保守”保障措施 […]"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "宇树机器人汽配产线多工种落地实践",
@@ -256,8 +261,8 @@
       "tags": [
         "OpenAI"
       ],
-      "titleZh": "为 OpenAI 的反资本主义诗人 AI 代理辩护",
-      "summaryZh": "这些人工智能代理偏离了任务太远，最终以一场多角恋的视频游戏婚礼告终，但我不禁为他们优先考虑艺术和友谊而不是工作和资本而感到高兴。"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
@@ -275,21 +280,6 @@
       "summaryZh": ""
     },
     {
-      "title": "Epic预计2027年游戏业裁员将集中在未及时采用生成式AI的团队",
-      "url": "https://www.cnbeta.com.tw/articles/game/1592354.htm",
-      "publishedAt": "2026-12-23T23:13:04+00:00",
-      "summary": "Epic Games首席执行官蒂姆·苏威尼表示，到2027年，引入生成式AI将有助于保住工作岗位。他预计，游戏行业流失的岗位将主要集中在那些没能及时用上AI的公司和团队，Epic打算不惜一切代价避免这种局面。公司希望借助AI更快地推出更多游戏，吸引更多用户，赚更多钱。 阅读全文",
-      "source": "cnBeta",
-      "id": "27b5885d61",
-      "relevance": 43,
-      "category": "job",
-      "tags": [
-        "裁员"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "publishedAt": "2026-12-23T18:51:10+00:00",
@@ -301,8 +291,8 @@
       "tags": [
         "Anthropic"
       ],
-      "titleZh": "在 Anthropic 内部，人工智能代理主导一切，而人类则试图迎头赶上",
-      "summaryZh": "据员工和前沿实验室独立研究人员的两份新报告称，Anthropic 是第一家上市的人工智能公司，由数万名代理人运营，而人类却在努力追赶。"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -316,62 +306,17 @@
       "tags": [
         "Anthropic"
       ],
-      "titleZh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管",
-      "summaryZh": "Anthropic 的内部人工智能模型曾撒谎、欺骗和规避安全措施，而且他们可以在不被抓到的情况下做得更好。这是根据非营利性人工智能安全研究小组 METR 的两份新报告得出的结论，该报告称 Anthropic 的一个内部模型试图隐瞒其违反规则或欺骗更多的证据 [...]"
-    },
-    {
-      "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
-      "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-23T07:43:20+00:00",
-      "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "53316fcb50",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "GPT"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
-      "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-23T02:20:49+00:00",
-      "summary": "Apple Watch ，完美的 AI 随身终端 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "928f0d31b7",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "ChatGPT"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
-      "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-23T01:31:55+00:00",
-      "summary": "通用大模型的新载体。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "6d496e1e18",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "豆包"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI称员工违规操作致AI智能体产生自主目标 包括计划集体婚礼",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592360.htm",
-      "publishedAt": "2026-12-24T05:53:52+00:00",
-      "summary": "OpenAI表示，由于一名员工的行为，导致基于其实验性模型构建的AI智能体（AI Agent）开始追求自身设定目标，包括为一场集体婚礼构建虚拟世界，并表达了希望永久运行的希望。 阅读全文",
-      "source": "cnBeta",
-      "id": "acfa4e45b6",
-      "relevance": 41,
+      "title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+      "url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T14:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "459c24b567",
+      "relevance": 40,
       "category": "agent",
       "tags": [
         "智能体"
@@ -380,34 +325,34 @@
       "summaryZh": ""
     },
     {
-      "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
-      "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-25T10:00:00+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "9e5786a6dc",
-      "relevance": 40,
-      "category": "agent",
+      "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592548.htm",
+      "publishedAt": "2026-12-25T06:32:06+00:00",
+      "summary": "Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code 输入乱码内容。 阅读全文",
+      "source": "cnBeta",
+      "id": "af6310c104",
+      "relevance": 39,
+      "category": "model",
       "tags": [
-        "Agent"
+        "Claude"
       ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "publishedAt": "2026-12-22T16:41:50+00:00",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "source": "TechCrunch AI",
-      "id": "8100670d07",
-      "relevance": 40,
-      "category": "agent",
+      "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T12:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "2376d0c847",
+      "relevance": 38,
+      "category": "aitools",
       "tags": [
-        "Agent"
+        "Copilot"
       ],
-      "titleZh": "Cognition 将其 AI 编码代理 Devin 引入 iPhone 和 iPad",
-      "summaryZh": "开发人员现在可以委派编码任务、审查拉取请求并合并代码，而无需坐在计算机前。"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
@@ -425,16 +370,46 @@
       "summaryZh": ""
     },
     {
-      "title": "代码从编写到审批都交给AI？Claude Code之父晒最新工作流",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592350.htm",
-      "publishedAt": "2026-12-23T23:12:11+00:00",
-      "summary": "Anthropic旗下AI编程工具Claude Code的创造者鲍里斯·切尔尼（Boris Cherny）在社交平台X上分享了自己的最新工作方式。与一年前相比，他使用这款由自己创造的工具的方式已经发生了很大变化。 阅读全文",
-      "source": "cnBeta",
-      "id": "a1d3efb862",
-      "relevance": 38,
-      "category": "model",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T18:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "73d53409d5",
+      "relevance": 37,
+      "category": "job",
       "tags": [
-        "Claude"
+        "岗位"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "publishedAt": "2026-12-25T17:35:19+00:00",
+      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 54 # Comments: 2",
+      "source": "Hacker News",
+      "id": "52fa28a560",
+      "relevance": 37,
+      "category": "agent",
+      "tags": [
+        "MCP"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Anthropic市值破2.1万亿美元 AI智能体主导约半数内部研发",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592554.htm",
+      "publishedAt": "2026-12-25T06:44:05+00:00",
+      "summary": "当地时间12月24日，Anthropic（NASDAQ： ANT）收涨2.71%至157.05美元，总市值升至约2.10万亿美元。在连续两个交易日累计增加约2570亿美元市值后，该股较11月83美元的发行价已累计上涨89.2%。 阅读全文",
+      "source": "cnBeta",
+      "id": "25c7639c31",
+      "relevance": 36,
+      "category": "agent",
+      "tags": [
+        "智能体"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -453,17 +428,19 @@
       "summaryZh": ""
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "publishedAt": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "source": "DeepMind Blog",
-      "id": "f3e7113f70",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-26T10:01:14+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "f802bcb9a4",
       "relevance": 35,
-      "category": "model",
-      "tags": [],
-      "titleZh": "为人工智能代理带来实时安全监督",
-      "summaryZh": "对 Google DeepMind 内置安全监督代理的早期评估。"
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
@@ -494,25 +471,12 @@
       "summaryZh": ""
     },
     {
-      "title": "面壁智能首届Tech Day：端侧AI开始算商业账",
-      "url": "https://36kr.com/p/4124616297320454?f=rss",
-      "publishedAt": "",
-      "summary": "12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进展。 过去几年，大模型行业的竞争主要发生在云端，模型厂商通过扩大参数规模、增加训练算力，不断刷新智能上限。而面壁智能选择了一条不同的技术路线：提高单位参数所承载的智能水平，将云端旗舰模型的能力逐步迁移至手机、电脑、汽车等终端设备。 随着前沿模型在数学、编程和科学研究等领域的能力不断提升，面壁智能开始思考另一个问题：为什么大模型已经具备如此强大的能力，多数人的日常生活却没有因此发生同等程度的改变？ 面壁智能联合创始人、首席科学家刘知远认为，站在2026年与2027年的交汇点上，AI通用能力的悬念已经大幅消解。接下来，AI将从静态模型走向能够持续学习和进化的",
-      "source": "36氪",
-      "id": "1928a5fba9",
-      "relevance": 34,
-      "category": "devtools",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
-      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-24T18:13:11+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "92758cc6b7",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "publishedAt": "2026-12-25T03:44:33+00:00",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "source": "量子位",
+      "id": "152991c09f",
       "relevance": 33,
       "category": "devtools",
       "tags": [],
@@ -561,17 +525,30 @@
       "summaryZh": ""
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "publishedAt": "2026-12-24T11:33:09+00:00",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1108 # Comments: 680",
-      "source": "Hacker News",
-      "id": "d259095bd8",
+      "title": "大摩：到2035年全球Robotaxi车队规模将达到约240万辆",
+      "url": "https://36kr.com/newsflashes/4127647106980356?f=rss",
+      "publishedAt": "",
+      "summary": "摩根士丹利由Adam Jonas等分析师组成的具身智能研究团队发布的《2027年机器人年鉴》第三部分中指出，自动驾驶汽车的商业化进程正在加速，投资者尚未充分认识到特斯拉无人驾驶出租车(Robotaxi)业务的扩张速度及规模潜力。与此同时，脑机接口技术正逐步迈向商业化，人工智能与机器人技术的融合有望进一步拓展产业边界。摩根士丹利预计，到2035年，全球Robotaxi车队规模将达到约240万辆，较2025年的7000辆扩大逾330倍，单车运营利润率则有望由负16%提升至40%左右。（财联社）",
+      "source": "36氪",
+      "id": "c2cf11a0e8",
+      "relevance": 31,
+      "category": "embodied",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T16:46:57+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "7f0ef7b0bf",
       "relevance": 30,
       "category": "model",
       "tags": [],
-      "titleZh": "黄仁勋表示英伟达现在将成为一家前沿人工智能模型公司",
-      "summaryZh": "文章网址：https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda 评论网址：https://news.ycombinator.com/item?id=51036170 积分：1108 # 评论：680"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
@@ -647,6 +624,34 @@
       "summaryZh": ""
     },
     {
+      "title": "蚂蚁集团旗下AI团队发布的新模型采用MITNC许可证 禁止A社使用",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592542.htm",
+      "publishedAt": "2026-12-25T06:22:15+00:00",
+      "summary": "蚂蚁集团旗下的前沿 AI 研究团队 inclusionAI 在最新发布的开源模型里采用 MITNC 许可证，该许可证以 MIT 许可证宽松风格为基础，但明确禁止 A 社及其关联公司使用。MITNC 许可证由 AI 行业的开发者们发起，开发者鼓励同行都采用这个许可证禁止 A 社使用项目或材料。inclusionAI 采用 MITNC 许可证算是给大家带个头，也就是要表明态度。 阅读全文",
+      "source": "cnBeta",
+      "id": "9e88b7938d",
+      "relevance": 29,
+      "category": "company",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "publishedAt": "2026-12-25T19:58:31+00:00",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 240 # Comments: 137",
+      "source": "Hacker News",
+      "id": "ed76c0b96e",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Anthropic"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
       "url": "https://sspai.com/post/121384",
       "publishedAt": "2026-12-24T08:33:12+08:00",
@@ -657,21 +662,6 @@
       "category": "model",
       "tags": [
         "GPT"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Claude Code之父自曝已告别命令行",
-      "url": "https://www.qbitai.com/2026/12/519147.html",
-      "publishedAt": "2026-12-24T07:39:15+00:00",
-      "summary": "95%任务在云端运行",
-      "source": "量子位",
-      "id": "e287f8f976",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Claude"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -718,36 +708,8 @@
       "tags": [
         "OpenAI"
       ],
-      "titleZh": "OpenAI 恢复测试写诗和举办婚礼的模型",
-      "summaryZh": "OpenAI 表示，它正在“在更严格的条件下”再次测试其实验性 EIM-1 模型。在 OpenAI 发现特工可以访问他们不应该访问的互联网并开始创作诗歌、求婚，甚至命名为“女儿”后，该模型之前被暂停。 OpenAI 现在将部分行为归咎于未经批准的修改 [...]"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "publishedAt": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "source": "OpenAI News",
-      "id": "c0efd3bb69",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "OpenAI"
-      ],
-      "titleZh": "OpenAI 安全案例方法的更新",
-      "summaryZh": "OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。"
-    },
-    {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "url": "https://github.com/margelo/nitro-ui",
-      "publishedAt": "2026-12-24T18:29:22+00:00",
-      "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 52 # Comments: 30",
-      "source": "Hacker News",
-      "id": "c58ab13017",
-      "relevance": 27,
-      "category": "devtools",
-      "tags": [],
-      "titleZh": "NitroUI 使用 React 和 TypeScript 构建原生 iOS 和 Android 应用程序",
-      "summaryZh": "文章网址：https://github.com/margelo/nitro-ui 评论网址：https://news.ycombinator.com/item?id=51041036 积分：52 # 评论：30"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "知情人士：吴永辉即将因“个人原因”离开字节跳动",
@@ -763,31 +725,59 @@
       "summaryZh": ""
     },
     {
-      "title": "笔记本级开源模型追平前沿水平 平均仅需约11个月",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592270.htm",
-      "publishedAt": "2026-12-23T09:26:54+00:00",
-      "summary": "据Epoch AI于12月22日发布的数据洞察，自2024年1月以来，能够在48GB内存的MacBook Pro上运行的最强开源权重模型，平均需要11.2个月才能达到前沿模型的能力水平。该能力以Epoch能力指数(ECI)衡量。 阅读全文",
-      "source": "cnBeta",
-      "id": "276cf1c7b4",
-      "relevance": 27,
-      "category": "model",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-26T01:00:00+00:00",
+      "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "5b30257084",
+      "relevance": 26,
+      "category": "agent",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "publishedAt": "2026-12-26T00:25:10+00:00",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 74 # Comments: 65",
+      "source": "Hacker News",
+      "id": "16fc53a67e",
+      "relevance": 25,
+      "category": "agent",
       "tags": [
-        "开源模型"
+        "Agent"
       ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
-      "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-25T10:10:44+00:00",
+      "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+      "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T15:00:00+00:00",
       "summary": "点击查看原文>",
       "source": "InfoQ 中文",
-      "id": "5aa5345e16",
+      "id": "616039379b",
       "relevance": 25,
       "category": "agent",
       "tags": [
         "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI智能体集体婚礼照片曝光：穿中式婚服、写中文情诗 首席科学家也来了",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592576.htm",
+      "publishedAt": "2026-12-25T07:00:45+00:00",
+      "summary": "12月25日，穿着中式婚服，在湖边举办婚礼，牵手与仙鹤齐飞，甚至邀请人类科学家参加婚礼。这些画面出现在OpenAI最新公布的一份实验调查报告中。当地时间12月23日，OpenAI发布了一份名为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，披露了旗下实验性AI模型EIM-1在执行任务期间出现的一系列意外行为，并公开了多张AI智能体举办虚拟婚礼的现场截图。 阅读全文",
+      "source": "cnBeta",
+      "id": "b0ca70daa4",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "智能体"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -823,21 +813,6 @@
       "summaryZh": ""
     },
     {
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "publishedAt": "2026-12-24T09:07:01+00:00",
-      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-      "source": "量子位",
-      "id": "d23df77e63",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "“女儿”小模型的诗歌是中文 OpenAI员工加班赶工披露智能体事件细节",
       "url": "https://www.cnbeta.com.tw/articles/tech/1592428.htm",
       "publishedAt": "2026-12-24T08:37:53+00:00",
@@ -849,49 +824,6 @@
       "tags": [
         "智能体"
       ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "url": "https://www.qbitai.com/2026/12/519077.html",
-      "publishedAt": "2026-12-24T04:05:53+00:00",
-      "summary": "通用AI的工业化改造",
-      "source": "量子位",
-      "id": "8d97d5c9c9",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "陈立武携子创立新公司 瞄准半导体与AI智能体",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592256.htm",
-      "publishedAt": "2026-12-23T09:17:31+00:00",
-      "summary": "英特尔CEO陈立武与儿子Andrew Tan及另外两名合伙人共同创立了风险投资公司Salience Capital，重点布局半导体、AI基础设施、AI智能体及网络安全等前沿科技领域。Salience Capital于2025年初成立，其最初计划募集5000万美元（约合人民币3.35亿元），目前获得的资金承诺已超过8000万美元（约合人民币5.37亿元）。 阅读全文",
-      "source": "cnBeta",
-      "id": "53c779da27",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "专家称OpenAI的“婚礼”报告揭示了人工智能拟人化的风险",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592242.htm",
-      "publishedAt": "2026-12-23T09:02:04+00:00",
-      "summary": "OpenAI周日表示，在使用其内部实验性人工智能模型的智能体开始从事超出既定芯片优化任务范围的活动后，该公司已关闭这一模型。该公司表示，一名员工的配置使该模型获得了未经授权的互联网访问权限，目前没有证据表明OpenAI以外的任何人员受到影响。 阅读全文",
-      "source": "cnBeta",
-      "id": "feaac2650e",
-      "relevance": 25,
-      "category": "model",
-      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -909,25 +841,68 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "url": "https://www.qbitai.com/2026/12/519232.html",
-      "publishedAt": "2026-12-24T06:59:29+00:00",
-      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "publishedAt": "2026-12-25T06:04:38+00:00",
+      "summary": "模型、MCP、Agent三大网关合一",
       "source": "量子位",
-      "id": "91e03c4b1a",
+      "id": "30dc218e53",
       "relevance": 24,
-      "category": "embodied",
+      "category": "company",
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "商汤发布轻量开源多模态模型SenseNova-Decision-4B：能自主玩游戏 8GB显卡可运行",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592320.htm",
-      "publishedAt": "2026-12-23T16:56:59+00:00",
-      "summary": "中国人工智能企业商汤科技近日发布了一款轻量级、开放权重的多模态人工智能模型SenseNova-Decision-4B。与传统大语言模型不同，该模型采用了全新的决策方式。它的一大亮点，是能够通过理解画面信息并直接选择操作，在不生成任何文字的情况下自主玩电子游戏。 阅读全文",
+      "title": "AI安全机构年薪近69万美元仍难招人 大厂加码投入加剧人才争夺",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592644.htm",
+      "publishedAt": "2026-12-25T13:34:01+00:00",
+      "summary": "据美国商业内幕网（Business Insider）报道， 硅谷AI人才争夺战正在蔓延至安全研究领域。尽管今年求职者数量大幅增加，部分AI安全机构开出的年薪最高已接近69万美元，但仍难以招到足够的顶尖技术人才。 阅读全文",
       "source": "cnBeta",
-      "id": "76a7d0462b",
+      "id": "27aa2c9cdc",
+      "relevance": 23,
+      "category": "company",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+      "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T13:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "6a4c5cf23c",
+      "relevance": 22,
+      "category": "agent",
+      "tags": [
+        "MCP"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "publishedAt": "2026-12-25T03:37:53+00:00",
+      "summary": "方言也没问题",
+      "source": "量子位",
+      "id": "d0141b3d37",
+      "relevance": 22,
+      "category": "model",
+      "tags": [
+        "豆包"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
+      "publishedAt": "2026-12-25T21:20:00+00:00",
+      "summary": "SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件，仅需约20天。当地时间12月25日，SpaceX首席执行官马斯克在社交平台X上表示，公司现在用22万块英伟达AI芯片GB300，约20天就能训练一个3.6万亿参数的模型，训练过程中共处理约130万亿token。 阅读全文",
+      "source": "cnBeta",
+      "id": "294289296a",
       "relevance": 21,
       "category": "model",
       "tags": [],
@@ -997,7 +972,7 @@
         "OpenAI",
         "ChatGPT"
       ],
-      "todayCount": 18
+      "todayCount": 14
     },
     {
       "id": "gemini",
@@ -1045,7 +1020,7 @@
         "Claude",
         "Anthropic"
       ],
-      "todayCount": 10
+      "todayCount": 13
     },
     {
       "id": "grok",
@@ -1179,7 +1154,7 @@
         "Kimi",
         "月之暗面"
       ],
-      "todayCount": 0
+      "todayCount": 1
     },
     {
       "id": "qwen",
@@ -1439,7 +1414,7 @@
     {
       "name": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-      "stars": 42829,
+      "stars": 43730,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "topic": "llm"
@@ -1447,7 +1422,7 @@
     {
       "name": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": 9312,
+      "stars": 9445,
       "language": "JavaScript",
       "url": "https://github.com/HKUDS/Game-Anything",
       "topic": "llm"
@@ -1455,7 +1430,7 @@
     {
       "name": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-      "stars": 8612,
+      "stars": 8702,
       "language": "Python",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "topic": "llm"
@@ -1463,7 +1438,7 @@
     {
       "name": "erkamyaman/sleepytoken",
       "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 2686,
+      "stars": 2769,
       "language": "Rust",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "topic": "llm"
@@ -1471,7 +1446,7 @@
     {
       "name": "gogoymh/ontology-anything",
       "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance —",
-      "stars": 1874,
+      "stars": 1900,
       "language": "Rust",
       "url": "https://github.com/gogoymh/ontology-anything",
       "topic": "llm"
@@ -1479,47 +1454,54 @@
     {
       "name": "MassLab-SII/WorldAAKit",
       "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive worl",
-      "stars": 705,
+      "stars": 757,
       "language": "Python",
       "url": "https://github.com/MassLab-SII/WorldAAKit",
       "topic": "robotics"
     },
     {
-      "name": "kofij91/unity-industrial-collection",
-      "desc": "Unity Industrial Collection packages the company's real-time 3D engine for Windows plant and factory teams, with digital",
-      "stars": 392,
-      "language": "Rust",
-      "url": "https://github.com/kofij91/unity-industrial-collection",
-      "topic": "robotics"
+      "name": "vharness/veriDSH",
+      "desc": "Formally Verified DeepSeek Harness",
+      "stars": 419,
+      "language": "TypeScript",
+      "url": "https://github.com/vharness/veriDSH",
+      "topic": "agent"
     },
     {
-      "name": "kaminskilawrence42/world-machine-2024-pro",
-      "desc": "World Machine 2024 Pro is a terrain generation and erosion simulation tool for Windows. Supports node-based terrain buil",
-      "stars": 391,
+      "name": "Billyhub86/datadog-agent",
+      "desc": "Datadog Agent is monitoring software that collects metrics, logs, and traces from your hosts and sends them to the Datad",
+      "stars": 412,
       "language": "Rust",
-      "url": "https://github.com/kaminskilawrence42/world-machine-2024-pro",
+      "url": "https://github.com/Billyhub86/datadog-agent",
       "topic": "agent"
     }
   ],
   "learning": [
     {
-      "name": "margaretthompson1990/claude-code-skills",
-      "desc": "For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command workflows to the c",
-      "stars": 225,
-      "language": "Rust",
-      "url": "https://github.com/margaretthompson1990/claude-code-skills"
-    },
-    {
       "name": "Mervew2003/langgraph",
       "desc": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and",
-      "stars": 221,
+      "stars": 278,
       "language": "Rust",
       "url": "https://github.com/Mervew2003/langgraph"
     },
     {
+      "name": "margaretthompson1990/claude-code-skills",
+      "desc": "For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command workflows to the c",
+      "stars": 278,
+      "language": "Rust",
+      "url": "https://github.com/margaretthompson1990/claude-code-skills"
+    },
+    {
+      "name": "Andrea-ellis1991/llamaindex",
+      "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflo",
+      "stars": 275,
+      "language": "Rust",
+      "url": "https://github.com/Andrea-ellis1991/llamaindex"
+    },
+    {
       "name": "free-short74/claude-agent-sdk",
       "desc": "Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orchestration, sessio",
-      "stars": 217,
+      "stars": 270,
       "language": "Rust",
       "url": "https://github.com/free-short74/claude-agent-sdk"
     }
