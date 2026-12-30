@@ -1,39 +1,23 @@
 {
   "schema": 2,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:46:09+08:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T11:35:21+08:00",
   "generator": "ai-radar pipeline 0.2 (zero-token)",
   "stats": {
     "fetched": 1922,
-    "kept": 46,
-    "droppedIrrelevant": 221,
+    "kept": 53,
+    "droppedIrrelevant": 232,
     "droppedBlacklist": 0,
-    "droppedOld": 1655,
+    "droppedOld": 1637,
     "droppedDuplicate": 0,
     "sourcesOk": 14,
     "sourcesFailed": 3,
     "jobsAuto": 12,
     "repos": 8,
     "official": 4,
-    "translated": 13
+    "translated": 17
   },
   "news": [
-    {
-      "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
-      "url": "https://36kr.com/p/4131369112790528?f=rss",
-      "publishedAt": "",
-      "summary": "作者｜黄楠 编辑｜袁斯来 12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。这是人形机器人从展台演示走向线下消费门店日常运营的一次落地尝试。 全球首家具身智能机器人茶饮旗舰店（图源/企业） 具体到门店动线，不同机器人按分工承担对应功能。商用人形机器人Walker C1基于VLN+VLA视觉语言大模型，完成迎宾、空间导览、活动主持等工作，覆盖顾客进店、参观、体验、打卡全流程，能够根据现场环境动态调整交互逻辑与动作。 超仿生人形机器人U1 Pro搭载Resonance-LM情感大模型，在顾客等候、饮品介绍、取餐等环节进行交互，依托场景化对话提升门店互动体验。 优必选超仿生人形机器人U1 Pro（图源/企业） 商用服务机器人Cruzr 1S依靠U-SLAM自主导航与多模态感知能力，承担入口迎宾、客流引导、场内信息播报等",
-      "source": "36氪",
-      "id": "7682c853a9",
-      "relevance": 100,
-      "category": "embodied",
-      "tags": [
-        "具身智能",
-        "优必选"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
     {
       "title": "宇树科技勇夺首届CMG世界机器人登泰山大赛1金2银",
       "url": "https://www.unitree.com/cn/news/53",
@@ -51,21 +35,6 @@
       "summaryZh": ""
     },
     {
-      "title": "摩尔线程推出具身智能全栈平台并成立伙伴联盟",
-      "url": "https://36kr.com/newsflashes/4132782760027653?f=rss",
-      "publishedAt": "",
-      "summary": "12月29日，摩尔线程在MDC 2026上推出面向物理AI打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理AI发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”。发布会现场，搭载MTT E300 AI模组的人形机器人登台互动，依托“云端S5000训练+端侧E300部署”，展示了全身运动控制模型Anchor 1的端侧落地能力。（证券时报）",
-      "source": "36氪",
-      "id": "7ec52d05e6",
-      "relevance": 73,
-      "category": "embodied",
-      "tags": [
-        "具身智能"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "AI巨头高薪招聘数据中心社区事务经理 Anthropic年薪最高29.5万美元",
       "url": "https://www.cnbeta.com.tw/articles/tech/1592968.htm",
       "publishedAt": "2026-12-28T14:55:55+00:00",
@@ -76,22 +45,6 @@
       "category": "job",
       "tags": [
         "招聘"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-27T10:00:00+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "0a54f05dc8",
-      "relevance": 62,
-      "category": "agent",
-      "tags": [
-        "Agent",
-        "MCP"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -113,6 +66,37 @@
       "summaryZh": ""
     },
     {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T06:11:29-05:00",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "source": "The Verge AI",
+      "id": "711573dcb6",
+      "relevance": 56,
+      "category": "model",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "titleZh": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+      "summaryZh": "Anthropic 已从 Claude 桌面应用程序中删除了一个侵入性模块，该模块用于悄悄收集有关某些用户设备的信息，此前有人强烈反对将该检查功能描述为“间谍软件”。未公开的“Umber Finch”模块由中国开发者 WildVariable 发现，他发现该模块对他的 PC 执行了 153 次本机系统查询，并且 [...]"
+    },
+    {
+      "title": "川崎重工CEO：人形机器人不属于生产线 专用机器才是重工业的答案",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593152.htm",
+      "publishedAt": "2026-12-29T17:57:03+00:00",
+      "summary": "川崎重工业已研制出一款四足机器人，能够借助磁力吸附并攀爬船体垂直外壁，在上面完成焊接和喷漆作业。这款机器人体现了这家日本制造商的判断：对重工业而言，专为特定任务设计的机器人，比美国和中国正在研发的通用型人形机器人更有价值。川崎重工首席执行官桥本康彦甚至直言，业界竞相将人形机器人投入大规模生产的做法“几乎毫无意义”。 阅读全文",
+      "source": "cnBeta",
+      "id": "5a60941326",
+      "relevance": 55,
+      "category": "embodied",
+      "tags": [
+        "人形机器人"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "publishedAt": "2026-12-28T20:33:01+00:00",
@@ -126,35 +110,6 @@
       ],
       "titleZh": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
       "summaryZh": "随着 OpenAI 和 Anthropic 向新市场扩张，一位风险投资家和两位科技高管为希望在 2027 年保持竞争力并取得成功的 AI 初创公司创始人分享了五个经验教训。"
-    },
-    {
-      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-27T20:21:43+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "77b5d11d2a",
-      "relevance": 53,
-      "category": "model",
-      "tags": [
-        "OpenAI",
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
-      "url": "https://36kr.com/p/4132535926433283?f=rss",
-      "publishedAt": "",
-      "summary": "今日热点导览 大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金 从开源授权到内容访问，多家公司对Anthropic设限 谷歌Gemini加密码学护栏，禁止用Gemini破解密码系统 泄密、违规做求职辅导，字节跳动三季度辞退86名员工 OpenAI四季度营收增长放缓，表现落后内部预期 TOP3大新闻 中国境内发现针对人工智能开发环境的木马病毒 近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台在中国境内发现针对Windows平台人工智能开发环境的木马病毒，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。（央视新闻） “羊了个羊”成被执行人，官方回应：公司和股东之间因公",
-      "source": "36氪",
-      "id": "e373df62bc",
-      "relevance": 53,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
     },
     {
       "title": "OpenRouter周榜：DeepSeek继续领跑 腾讯混元新模型空降第三",
@@ -233,6 +188,36 @@
       "summaryZh": ""
     },
     {
+      "title": "元点机器人达成5000台消费级人形机器人量产交付",
+      "url": "https://36kr.com/newsflashes/4134148167230976?f=rss",
+      "publishedAt": "",
+      "summary": "36氪获悉，12月29日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，这一节点标志着元点M1成为全球首款达成这一量产规模的消费级人形机器人。",
+      "source": "36氪",
+      "id": "1ce2128926",
+      "relevance": 45,
+      "category": "embodied",
+      "tags": [
+        "人形机器人"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+      "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T01:04:43+00:00",
+      "summary": "功夫再高，也怕菜刀 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "091be51936",
+      "relevance": 43,
+      "category": "model",
+      "tags": [
+        "Gemini"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
       "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
       "publishedAt": "2026-12-29T12:00:00+00:00",
@@ -278,62 +263,43 @@
       "summaryZh": ""
     },
     {
-      "title": "美学者警示：OpenAI、Anthropic和英伟达的治理架构让股东难以问责",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592882.htm",
-      "publishedAt": "2026-12-28T02:25:48+00:00",
-      "summary": "12月28日，麻省理工学院（MIT）斯隆管理学院杰出高级讲师、富达投资前总裁罗伯特·波森（Robert C. Pozen）在《华尔街日报》撰文警告，科技企业特殊的股权和公司治理架构，正在削弱普通股东对创始人及董事会的问责能力。 阅读全文",
-      "source": "cnBeta",
-      "id": "2d6013e3ae",
-      "relevance": 43,
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "publishedAt": "2026-12-29T02:51:21+00:00",
+      "summary": "“Agent一天，地上一年”",
+      "source": "量子位",
+      "id": "1cccb1e64b",
+      "relevance": 42,
       "category": "model",
       "tags": [
-        "OpenAI"
+        "DeepSeek"
       ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
-      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-28T12:00:00+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "e84d4a3139",
+      "title": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
+      "url": "https://36kr.com/p/4134121137939972?f=rss",
+      "publishedAt": "",
+      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约3500字，建议阅读9分钟 硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre-A+轮融资，累计融资金额近亿元人民币。其中，Pre-A轮由启赋资本、金沙江创投共同领投，产业方湖南灵犀资本跟投；Pre-A+轮由清智资本领投，洛可可创新设计集团等产业方跟投。向阳资本担任财务顾问。 风暴智能成立于2024年，是一家AI原生的智能理疗科技企业，自主研发人体感知、个性化决策与柔顺控制技术，旨在将传统依赖人工经验的身体护理服务转化为可标准化、规模化交付的智能服务。 创始人李晓辉博士毕业于新南威尔士大学系统与控制方向，曾在鹏城实验室从事具身智能研究；CTO莫继学博士���业于哈尔滨工业大学机械工程方向，曾任深圳市人工智能与机器人研究院副研究员。 按摩理疗是一个需求成熟、覆盖人群广泛且具有持续复购属性的消费服务市场，但在李",
+      "source": "36氪",
+      "id": "70d4d2f4ad",
       "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
+      "category": "embodied",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
-      "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-28T11:15:36+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "3b3217863f",
-      "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-27T11:00:00+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "eb3075b3b2",
-      "relevance": 40,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
+      "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+      "url": "https://36kr.com/p/4133201263732232?f=rss",
+      "publishedAt": "",
+      "summary": "访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，但要把模型训到万亿参数，所需的卡量会增加到几万张。 当时，海外高端GPU的供应限制日趋严格，要凑齐几万张同型号的卡，LongCat团队没有把握。“我们当时不是不能用英伟达的卡，但长远来看，将来要是拿不到足够的卡，训练规模就可能上不去。”蔡勋梁说。 三年前就决定用国产卡训练大模型，注定要面临很多挑战。当时，国产卡的单卡算力不及海外高端 GPU，要赶上同样的训练进度，往往得用更多的卡。而国产算力在大规模集群组网、卡间通信和训练稳定性等方面，尚处于探索阶段。据媒体报道，国内首个国产万卡集群直到2023年 10 月才跑通。 但美团还是早早做了这个选择。蔡勋梁说：",
+      "source": "36氪",
+      "id": "f0220ca7b8",
+      "relevance": 39,
+      "category": "model",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -351,6 +317,21 @@
       ],
       "titleZh": "",
       "summaryZh": ""
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publishedAt": "2026-12-29T20:15:00+00:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "TechCrunch AI",
+      "id": "9228559bb9",
+      "relevance": 36,
+      "category": "embodied",
+      "tags": [
+        "humanoid"
+      ],
+      "titleZh": "小鹏汽车首席执行官表示，人形机器人可能比汽车更有利可图",
+      "summaryZh": "小鹏汽车创始人兼首席执行官何小鹏告诉 TechCrunch，他预计公司的人形机器人业务在三到四年内将产生比汽车业务更多的利润。"
     },
     {
       "title": "Claude桌面版被曝内置“Umber Finch”设备检测模块 Anthropic称系针对滥用的测试",
@@ -377,8 +358,34 @@
       "tags": [
         "Gemini"
       ],
-      "titleZh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+      "titleZh": "谷歌表示正在增加护栏以防止 Gemini 削弱密码学",
       "summaryZh": "对于科技公司来说，以安全的名义限制人工智能模型的功能可能是一个令人担忧的决定。"
+    },
+    {
+      "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+      "url": "https://36kr.com/p/4133946246620680?f=rss",
+      "publishedAt": "",
+      "summary": "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到黑客攻击 TOP 3大新闻 黄仁勋无偿捐赠93.3万股英伟达股票，总市值近9亿元人民币 当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达CEO黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有31.1万股转入捐赠者建议基金。按照英伟达12月28日收盘股价141.85美元计算，黄仁勋此次捐赠的股票价值约1.3亿美元（现汇率约合8.7亿元人民币）。黄仁勋也曾在今年9月赠出合计43.8万股公司股票，其中29.2万股赠予黄仁勋夫妇基金会，14.6万股赠予一家捐赠人建议基金。 ",
+      "source": "36氪",
+      "id": "0982aebe08",
+      "relevance": 34,
+      "category": "company",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+      "url": "https://36kr.com/p/4124254097051912?f=rss",
+      "publishedAt": "",
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南山战新投等。义柏资本担任财务顾问。 本轮资金，将重点投向机器人原生履约与调度系统的持续建设、加快技术迭代与平台构建，市场落地以及团队扩充，持续推进Robovan无人货运车队规模化落地。 原子跳动成立于2026年，创始成员来自美团等头部科技大厂，公司定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。 平台上线数月来，原子跳动已积累上千个中小企业商家订阅平台服务，并持续复购续约；城市货运无人车（Robovan）运营规模已进入行业第一梯队，拿下顺丰、极兔、中通、满帮、益丰大药房、美菜",
+      "source": "36氪",
+      "id": "471201992a",
+      "relevance": 33,
+      "category": "company",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "AI重塑美国就业：部分企业初级程序员招聘量骤降四成 建筑工人吃香",
@@ -424,19 +431,32 @@
       "summaryZh": ""
     },
     {
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "publishedAt": "2026-12-28T19:51:59+00:00",
-      "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 379 # Comments: 201",
-      "source": "Hacker News",
-      "id": "e2333778a8",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publishedAt": "2026-12-29T16:05:00+00:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "TechCrunch AI",
+      "id": "7bb4006753",
+      "relevance": 30,
+      "category": "model",
+      "tags": [],
+      "titleZh": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
+      "summaryZh": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。以下是这家半导体巨头最大的投资。"
+    },
+    {
+      "title": "DeepSeek 12月29日再现服务异常：V4 Pro、V4.1 Flash及对话服务受影响，约33分钟恢复",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593096.htm",
+      "publishedAt": "2026-12-29T09:06:16+00:00",
+      "summary": "12月29日， DeepSeek今日下午再次出现服务异常，网页端及API服务性能下降，涉及DeepSeek V4 Pro API、DeepSeek V4.1 Flash API和对话服务，目前已恢复正常。 阅读全文",
+      "source": "cnBeta",
+      "id": "fdbf9fe750",
       "relevance": 30,
       "category": "model",
       "tags": [
         "DeepSeek"
       ],
-      "titleZh": "DeepSeek 工程师的思维",
-      "summaryZh": "文章网址：https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer 评论网址：https://news.ycombinator.com/item?id=51093131 积分：379 # 评论：201"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
       "title": "2026年互联网最危险人物：奥特曼达里奥上榜，还有“你”",
@@ -512,34 +532,34 @@
       "summaryZh": ""
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "publishedAt": "2026-12-29T01:18:53+00:00",
-      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 142 # Comments: 122",
-      "source": "Hacker News",
-      "id": "02098b1a61",
+      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-30T11:04:22+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "483849faee",
       "relevance": 28,
       "category": "model",
       "tags": [
         "Claude"
       ],
-      "titleZh": "删除 Claude 的欺诈预防测试",
-      "summaryZh": "文章网址：https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude 评论网址：https://news.ycombinator.com/item?id=51097445 积分：142 # 评论：122"
+      "titleZh": "",
+      "summaryZh": ""
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "publishedAt": "2026-12-28T20:36:56+00:00",
-      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 786 # Comments: 281",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "publishedAt": "2026-12-30T01:09:28+00:00",
+      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 100 # Comments: 104",
       "source": "Hacker News",
-      "id": "6d30b833ec",
+      "id": "3935416eb3",
       "relevance": 28,
       "category": "model",
       "tags": [
-        "Claude"
+        "ChatGPT"
       ],
-      "titleZh": "检查 Claude Desktop 的隐藏设备检查是否在您的计算机上运行",
-      "summaryZh": "文章网址：https://github.com/LayoutXML/Umber-Finch-check 评论网址：https://news.ycombinator.com/item?id=51093851 积分：786 # 评论：281"
+      "titleZh": "ChatGPT 不是你的朋友",
+      "summaryZh": "文章网址：http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html 评论网址：https://news.ycombinator.com/item?id=51112813 积分：100 # 评论：104"
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -555,6 +575,21 @@
       ],
       "titleZh": "Gemini 的专用密码分析保护措施",
       "summaryZh": ""
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "publishedAt": "2026-12-29T15:16:26+00:00",
+      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. Comments URL: https://news.ycombinator.com/item?id=51",
+      "source": "Hacker News",
+      "id": "7b54f449db",
+      "relevance": 27,
+      "category": "devtools",
+      "tags": [
+        "WebAssembly"
+      ],
+      "titleZh": "Show HN：Windows 3.1 移植到 WebAssembly，无需模拟器或 VM",
+      "summaryZh": "这是 Windows 3.1 到 WebAssembly 的端口。没有仿真或虚拟机。好吧，除了 WASM VM，但你明白我的意思了。这是一个相当完整的移植，由 Opus 5.6 完成。应用程序、声音、打印、串行通信等大部分都可以工作。它的边缘仍然很粗糙，所以不要在生产中使用它，但它对于纸牌游戏很有用。评论网址：https://news.ycombinator.com/item?id=51"
     },
     {
       "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
@@ -583,6 +618,36 @@
       "summaryZh": ""
     },
     {
+      "title": "消费者用AI智能体代办退款退订，真人客服遇上新难题",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593178.htm",
+      "publishedAt": "2026-12-29T19:33:33+00:00",
+      "summary": "据彭博社报道，随着个人AI智能体逐渐普及，越来越多消费者开始让AI代替自己联系客服，处理退款、取消订阅、修改预订和讨价还价等事务。 对真人客服而言，这些不会失去耐心的AI客户带来了新的工作难题。 阅读全文",
+      "source": "cnBeta",
+      "id": "3e3bba77cf",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-29T16:11:28+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "90a1fbcde3",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "AI编程提速后，程序员开始找退路：有人街头弹吉他，有人转行炒股、画画",
       "url": "https://www.cnbeta.com.tw/articles/tech/1592966.htm",
       "publishedAt": "2026-12-28T14:55:33+00:00",
@@ -598,16 +663,59 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-27T20:26:01+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "bd09f06bec",
+      "title": "月之暗面发布Kimi生命科学套件，持续开放模型权重助力科研创新",
+      "url": "https://36kr.com/newsflashes/4134109992953350?f=rss",
+      "publishedAt": "",
+      "summary": "36氪获悉，月之暗面宣布推出Kimi生命科学套件，集成20项专业科研技能，接入10余个生物医学数据库，支持药物靶点评估、组学分析、蛋白质设计、科研绘图及论文撰写等任务，科研人员无需自行训练模型即可使用。",
+      "source": "36氪",
+      "id": "649bcebee8",
       "relevance": 25,
-      "category": "agent",
+      "category": "model",
       "tags": [
-        "智能体"
+        "月之暗面"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+      "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T00:14:00+00:00",
+      "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "91643be972",
+      "relevance": 22,
+      "category": "model",
+      "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "publishedAt": "2026-12-29T15:45:09+00:00",
+      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 465 # Comments: 118",
+      "source": "Hacker News",
+      "id": "ba1488b8e8",
+      "relevance": 22,
+      "category": "model",
+      "tags": [
+        "Mistral"
+      ],
+      "titleZh": "Marlin-4B、2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+      "summaryZh": "文章网址：https://github.com/simeronAI/marlin 评论网址：https://news.ycombinator.com/item?id=51105330 积分：465 # 评论：118"
+    },
+    {
+      "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+      "url": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-29T09:15:40+00:00",
+      "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "a8fa66bff7",
+      "relevance": 22,
+      "category": "aitools",
+      "tags": [
+        "Codex"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -641,6 +749,21 @@
       "summaryZh": ""
     },
     {
+      "title": "豆包工作上线创作入口",
+      "url": "https://36kr.com/newsflashes/4134130224948993?f=rss",
+      "publishedAt": "",
+      "summary": "36氪获悉，豆包工作正式上线“创作”入口，面向电商带货、社媒营销、品牌视觉等专业场景，创作入口提供技能和效果参考。开放创作模式、模型、图片比例、生成张数、视频时长等核心配置。",
+      "source": "36氪",
+      "id": "fd3bb2415b",
+      "relevance": 22,
+      "category": "model",
+      "tags": [
+        "豆包"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "英伟达重组AI芯片测试部门 Liang Xue升任总监并扩大职责",
       "url": "https://www.cnbeta.com.tw/articles/tech/1593032.htm",
       "publishedAt": "2026-12-29T02:33:28+00:00",
@@ -665,32 +788,6 @@
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
-    },
-    {
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "publishedAt": "2026-12-28T02:58:09+00:00",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "source": "量子位",
-      "id": "0afbe81ea1",
-      "relevance": 21,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "publishedAt": "2026-12-26T18:25:12+00:00",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "source": "TechCrunch AI",
-      "id": "a2c63a5590",
-      "relevance": 21,
-      "category": "model",
-      "tags": [],
-      "titleZh": "研究发现，当用户拒绝时，人工智能聊天机器人会放弃安全的医疗建议",
-      "summaryZh": "一项新的研究表明，虽然人工智能聊天机器人在第一次被询问时可以提供可靠的医疗建议，但面对用户的抵制，它们通常会放弃这些建议。"
     }
   ],
   "models": [
@@ -727,7 +824,7 @@
         "OpenAI",
         "ChatGPT"
       ],
-      "todayCount": 7
+      "todayCount": 6
     },
     {
       "id": "gemini",
@@ -755,7 +852,7 @@
         "Gemini",
         "DeepMind"
       ],
-      "todayCount": 2
+      "todayCount": 3
     },
     {
       "id": "claude",
@@ -775,7 +872,7 @@
         "Claude",
         "Anthropic"
       ],
-      "todayCount": 9
+      "todayCount": 8
     },
     {
       "id": "grok",
@@ -840,7 +937,7 @@
         "DeepSeek",
         "深度求索"
       ],
-      "todayCount": 2
+      "todayCount": 3
     },
     {
       "id": "glm",
@@ -909,7 +1006,7 @@
         "Kimi",
         "月之暗面"
       ],
-      "todayCount": 0
+      "todayCount": 1
     },
     {
       "id": "qwen",
@@ -960,7 +1057,7 @@
       ],
       "what": "1.智能社群管理（万人级）： 负责搭建与维护社群运营 Agent，实现万人社群的自动化答疑、活跃引导及违规监控，确保社群 7x24 小时高质量运转； 2.内容生产与宣发提效： 开发专门针对业务场景的内容宣发智能体（Content Agent），通过 AI 辅助产出高质量文案、海报",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2104460194154201088",
-      "postedAt": "2026年10月09日",
+      "postedAt": "2026年12月30日",
       "auto": true,
       "source": "腾讯招聘官网"
     },
@@ -1169,7 +1266,7 @@
     {
       "name": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-      "stars": 46413,
+      "stars": 47124,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "topic": "llm"
@@ -1177,7 +1274,7 @@
     {
       "name": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-      "stars": 9437,
+      "stars": 9686,
       "language": "Python",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "topic": "llm"
@@ -1185,80 +1282,66 @@
     {
       "name": "yushu-ing/MacOverseas",
       "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代",
-      "stars": 1999,
+      "stars": 2024,
       "language": "Swift",
       "url": "https://github.com/yushu-ing/MacOverseas",
       "topic": "llm"
     },
     {
+      "name": "thom-heinrich/piratecontextprotocol",
+      "desc": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and",
+      "stars": 1972,
+      "language": "Python",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "topic": "llm"
+    },
+    {
       "name": "KrisWuli006/k-graph-saas",
       "desc": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge grap",
-      "stars": 1931,
+      "stars": 1943,
       "language": "Python",
       "url": "https://github.com/KrisWuli006/k-graph-saas",
       "topic": "llm"
     },
     {
-      "name": "Sudhendra/pretrain-index",
-      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-veri",
-      "stars": 1834,
-      "language": "TypeScript",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "topic": "llm"
-    },
-    {
-      "name": "teee000/Roll-JEPA",
-      "desc": "Roll-JEPA learns compact, control-relevant visual representations end to end for robot control. For example, a ~20M-para",
-      "stars": 682,
-      "language": "Python",
-      "url": "https://github.com/teee000/Roll-JEPA",
-      "topic": "robotics"
-    },
-    {
       "name": "Lokesh-systems/rob-papen-rp-verb-2",
       "desc": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation space",
-      "stars": 676,
+      "stars": 706,
       "language": "Rust",
       "url": "https://github.com/Lokesh-systems/rob-papen-rp-verb-2",
       "topic": "robotics"
     },
     {
-      "name": "stanislav-stevens50/rob-papen-blue-3",
-      "desc": "Synthesizes subtractive and FM tones with dual filters and arpeggiation in the Windows synthesizer Rob Papen Blue 3.",
-      "stars": 669,
+      "name": "Ssokol0v04/rob-papen-rp-amod",
+      "desc": "Rob Papen's Rp Amod is an amplitude modulation synth plugin from the Dutch sound designer, used for rhythmic pulsing tex",
+      "stars": 704,
       "language": "Rust",
-      "url": "https://github.com/stanislav-stevens50/rob-papen-blue-3",
+      "url": "https://github.com/Ssokol0v04/rob-papen-rp-amod",
+      "topic": "robotics"
+    },
+    {
+      "name": "longsantiago951/rob-papen-rp-distort",
+      "desc": "Shapes and distorts audio through drive, filter and modulation stages in the Windows plugin Rp Distort.",
+      "stars": 702,
+      "language": "Rust",
+      "url": "https://github.com/longsantiago951/rob-papen-rp-distort",
       "topic": "robotics"
     }
   ],
   "learning": [
     {
-      "name": "margaretthompson1990/claude-code-skills",
-      "desc": "For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command workflows to the c",
-      "stars": 486,
-      "language": "Rust",
-      "url": "https://github.com/margaretthompson1990/claude-code-skills"
-    },
-    {
-      "name": "Mervew2003/langgraph",
-      "desc": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and",
-      "stars": 483,
-      "language": "Rust",
-      "url": "https://github.com/Mervew2003/langgraph"
-    },
-    {
       "name": "Andrea-ellis1991/llamaindex",
       "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflo",
-      "stars": 479,
+      "stars": 513,
       "language": "Rust",
       "url": "https://github.com/Andrea-ellis1991/llamaindex"
     },
     {
-      "name": "free-short74/claude-agent-sdk",
-      "desc": "Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orchestration, sessio",
-      "stars": 470,
+      "name": "Mervew2003/langgraph",
+      "desc": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and",
+      "stars": 510,
       "language": "Rust",
-      "url": "https://github.com/free-short74/claude-agent-sdk"
+      "url": "https://github.com/Mervew2003/langgraph"
     }
   ],
   "official": [
