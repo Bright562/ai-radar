@@ -1,48 +1,35 @@
 {
   "schema": 2,
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T11:46:12+08:00",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T11:52:37+08:00",
   "generator": "ai-radar pipeline 0.2 (zero-token)",
   "stats": {
     "fetched": 1952,
-    "kept": 80,
-    "droppedIrrelevant": 223,
-    "droppedBlacklist": 0,
-    "droppedOld": 1649,
+    "kept": 69,
+    "droppedIrrelevant": 224,
+    "droppedBlacklist": 1,
+    "droppedOld": 1658,
     "droppedDuplicate": 0,
     "sourcesOk": 15,
     "sourcesFailed": 2,
     "jobsAuto": 12,
     "repos": 8,
     "official": 4,
-    "translated": 0
+    "translated": 26
   },
   "news": [
     {
-      "title": "自变量，要给造机器人的同行卖「大脑」了",
-      "url": "http://www.geekpark.net/news/376052",
-      "publishedAt": "2026-12-28T18:43:24+08:00",
-      "summary": "具身智能，开始走大语言模型走过的路。 作者｜Li Yuan 编辑｜郑玄 今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。 但如果一家创业公司想做一款能够动手干活的机器人，情况就复杂得多。除了设计机械结构、选择电机和传感器，它可能还得组建一支算法团队，采集大量操作数据，训练模型，再反复上机调试。 过去两年，越来越多机器人公司开始意识到自己需要一颗聪明的「大脑」。但一个值得讨论的问题是，每家公司都需要自己造一颗吗？ 今年以来，具身智能行业里，一个颇有意思的变化正在发生。 在海外，造了几十年机器人的波士顿动力，开始与 Google DeepMind 合作，探索将 Gemini Robotics 模型应用到 Atlas 身上。在国内，也陆续有具身智能公司尝试将自己的模型能力封装成 API，开放给其他开发者",
-      "source": "极客公园",
-      "id": "308a058f91",
-      "relevance": 100,
-      "category": "embodied",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "波士顿动力拟增资1万亿韩元 为2028年人形机器人量产铺路",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593292.htm",
-      "publishedAt": "2026-12-30T09:00:48+00:00",
-      "summary": "现代汽车集团旗下机器人公司波士顿动力（Boston Dynamics）拟最早于2027年初实施规模约1万亿韩元的增资，为人形机器人Atlas在2028年实现量产筹集研发及生产设施建设资金。 阅读全文",
-      "source": "cnBeta",
-      "id": "cb66bfd401",
-      "relevance": 84,
+      "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+      "url": "https://36kr.com/p/3929011297746054?f=rss",
+      "publishedAt": "",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第185期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 3、求购银河通用",
+      "source": "36氪",
+      "id": "95d903ff6a",
+      "relevance": 83,
       "category": "embodied",
       "tags": [
-        "人形机器人",
-        "波士顿动力"
+        "月之暗面",
+        "具身智能"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -64,32 +51,18 @@
       "summaryZh": ""
     },
     {
-      "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
-      "url": "http://www.geekpark.net/news/376058",
-      "publishedAt": "2026-12-29T08:35:50+08:00",
-      "summary": "DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡 近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。 他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。 他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。」（来源：财联社） 预计 OpenAI 明年广告收入将覆盖全球免费用户成本 据英国《金融时报》近日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元的估值成功上市，就必须削减成本，并证明自己有能力将",
-      "source": "极客公园",
-      "id": "cd408a525e",
-      "relevance": 77,
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T19:18:24+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "e54c3599cd",
+      "relevance": 75,
       "category": "model",
       "tags": [
-        "DeepSeek",
-        "Kimi"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？",
-      "url": "http://www.geekpark.net/news/376029",
-      "publishedAt": "2026-12-28T16:08:10+08:00",
-      "summary": "作者｜Moonshot 编辑｜郑玄 今年 12 月，OpenAI 和 Anthropic 在发布新一代大语言模型时，不约而同地用视频制作展示了 AI 的编程能力。 OpenAI 让 GPT-6.3 Astra 参与制作了自己的发布视频。界面动画用 Python 编写，三维模型在 Blender 里搭建，几乎整支视频都在同一个 Codex 对话里完成。Anthropic 则让 Claude Opus 5.6 从零编写了一套流体模拟器和光照渲染器，用来制作一支 20 秒的商业广告。 过去两年，从 Sora 到 Seedance，AI 视频行业的技术竞争主要围绕视频生成模型展开。如今，大语言模型既能看懂视频，又能写代码、操作专业软件，已经可以直接参与影视后期制作。 最近，Flova 推出了一款面向内容团队的桌面端专业 AI 剪辑工作台 Flova Koda，接入了刚刚发布的两大旗舰模型 6.3 ",
-      "source": "极客公园",
-      "id": "d4c13456e4",
-      "relevance": 76,
-      "category": "model",
-      "tags": [
-        "GPT"
+        "OpenAI",
+        "Agent",
+        "灵巧手"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -111,6 +84,22 @@
       "summaryZh": ""
     },
     {
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T22:53:46+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "d3729a8502",
+      "relevance": 71,
+      "category": "model",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
       "url": "http://www.geekpark.net/news/376140",
       "publishedAt": "2026-12-30T11:22:05+08:00",
@@ -122,22 +111,6 @@
       "tags": [
         "DeepSeek",
         "月之暗面"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-30T13:00:00+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "7c836e8507",
-      "relevance": 63,
-      "category": "agent",
-      "tags": [
-        "智能体",
-        "Copilot"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -172,6 +145,21 @@
       "summaryZh": ""
     },
     {
+      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+      "url": "http://www.geekpark.net/news/376244",
+      "publishedAt": "2027-01-01T08:44:12+08:00",
+      "summary": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美元。Grok.com 上 Ultra 的月费为 200 美元，而苹果美国 App Store 中，Grok Build（面向 iPhone 和 iPad）里的 X Ultra 月度订阅标价为 259.99 美元。 Grok 5 主要面向编码和工程场景，擅长应对工程、数学和科学领域的难题，涵盖芯片设计、车辆仿真以及开放性研",
+      "source": "极客公园",
+      "id": "3324c4061f",
+      "relevance": 58,
+      "category": "model",
+      "tags": [
+        "Grok"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
       "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
       "url": "https://sspai.com/post/121983",
       "publishedAt": "2026-12-31T08:41:56+08:00",
@@ -187,32 +175,17 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-      "url": "https://www.qbitai.com/2026/12/520043.html",
-      "publishedAt": "2026-12-29T07:58:20+00:00",
-      "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-      "source": "量子位",
-      "id": "1ca047c996",
-      "relevance": 58,
-      "category": "model",
-      "tags": [
-        "OpenAI"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-      "url": "https://sspai.com/post/121835",
-      "publishedAt": "2026-12-29T08:26:12+08:00",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
-      "source": "少数派",
-      "id": "c049e9ac95",
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T19:04:31+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "08357fb9dd",
       "relevance": 56,
       "category": "model",
       "tags": [
         "Claude",
-        "Anthropic"
+        "Claude Code"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -230,16 +203,16 @@
         "Claude",
         "Anthropic"
       ],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+      "summaryZh": "Anthropic 已从 Claude 桌面应用程序中删除了一个侵入性模块，该模块用于悄悄收集有关某些用户设备的信息，此前有人强烈反对将该检查功能描述为“间谍软件”。未公开的“Umber Finch”模块由中国开发者 WildVariable 发现，他发现该模块对他的 PC 执行了 153 次本机系统查询，并且 [...]"
     },
     {
-      "title": "川崎重工CEO：人形机器人不属于生产线 专用机器才是重工业的答案",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593152.htm",
-      "publishedAt": "2026-12-29T17:57:03+00:00",
-      "summary": "川崎重工业已研制出一款四足机器人，能够借助磁力吸附并攀爬船体垂直外壁，在上面完成焊接和喷漆作业。这款机器人体现了这家日本制造商的判断：对重工业而言，专为特定任务设计的机器人，比美国和中国正在研发的通用型人形机器人更有价值。川崎重工首席执行官桥本康彦甚至直言，业界竞相将人形机器人投入大规模生产的做法“几乎毫无意义”。 阅读全文",
+      "title": "2027科技前瞻：廉价AI、人形机器人崛起，SpaceX特斯拉仍会合并？",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593508.htm",
+      "publishedAt": "2026-12-31T07:19:29+00:00",
+      "summary": "12月31日，《华尔街日报》发文，对2027年的科技趋势进行了预测。从“氛围编程”、AI智能体，到人形机器人和21世纪国防科技，未来一年人们将见证这些科技的快速发展，并在个人生活和工作生活中亲身体验这些变化。 以下是2027年值得关注的科技趋势： 阅读全文",
       "source": "cnBeta",
-      "id": "5a60941326",
+      "id": "b0bd8138a9",
       "relevance": 55,
       "category": "embodied",
       "tags": [
@@ -249,60 +222,33 @@
       "summaryZh": ""
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "publishedAt": "2026-12-28T20:33:01+00:00",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "source": "TechCrunch AI",
-      "id": "c7432ebaf2",
-      "relevance": 54,
-      "category": "model",
+      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T18:08:15+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "78f7050c4e",
+      "relevance": 53,
+      "category": "agent",
       "tags": [
-        "OpenAI"
+        "Agent"
       ],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "科技巨头高薪招募“社区关系经理” 力图缓解数据中心周边居民不满",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593212.htm",
-      "publishedAt": "2026-12-30T04:12:52+00:00",
-      "summary": "美国多家大型科技和人工智能企业近日纷纷开出六位数年薪，招聘专职的社区关系岗位人员，试图在全美针对数据中心的抗议不断升级之际，赢得当地居民的好感。 发布此类招聘信息的公司包括Google、Meta、亚马逊、微软、OpenAI和Anthropic。 阅读全文",
+      "title": "英国招聘巨头负责人警告:AI正“吞噬”编程与应届生岗位",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593572.htm",
+      "publishedAt": "2026-12-31T13:00:17+00:00",
+      "summary": "近来，一些AI支持者对“人工智能正在摧毁就业市场”的说法提出反驳，但英国最大招聘公司Reed的首席执行官兼董事长詹姆斯·里德(James Reed)并不认同。他表示，英国的工作岗位正被AI“吞噬”，受冲击最明显的是应届毕业生岗位和编程类岗位。 阅读全文",
       "source": "cnBeta",
-      "id": "fc19da23f9",
-      "relevance": 51,
+      "id": "dbd8a85857",
+      "relevance": 53,
       "category": "job",
       "tags": [
-        "招募"
+        "招聘",
+        "岗位"
       ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "字节跳动发内部通知：禁止员工从事任何形式经营性求职辅导",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593282.htm",
-      "publishedAt": "2026-12-30T07:29:58+00:00",
-      "summary": "12月30日，长安街知事12月29日获悉，字节跳动企业纪律与职业道德委员会再发内部通知，明确员工不得出借内部工作账号，不得从事经营性求职辅导活动，不得在社交媒体披露公司内部信息或发表不实言论。 阅读全文",
-      "source": "cnBeta",
-      "id": "c3ddc3dac0",
-      "relevance": 47,
-      "category": "company",
-      "tags": [
-        "求职"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台",
-      "url": "http://www.geekpark.net/news/376028",
-      "publishedAt": "2026-12-28T14:51:56+08:00",
-      "summary": "2026 年底，消费级具身智能机器人开始从展台往客厅搬了。 12 月 26 日，厦门，吴晓波「AI 闪耀中国 2026」年终大秀开场时，台上并排站了两个「吴晓波」。小的那个身高 88 厘米，套着缩小版西装，说话的声线和停顿节奏跟吴晓波本人如出一辙。 这台机器是上纬新材旗下消费级具身智能品牌「启元机器人」推出的启元 Q1。前几天，吴晓波频道还发过一条短片《送给外孙的第一台机器人》，片子里出镜的是启元机器人另一款产品启元 T1，文案里写了一句「一个新生儿的第一百天，与一家机器人公司的第一万台」。 过去两年，机器人领域的新闻实在太多了。跳舞、跑马拉松、叠衣服的视频隔阵子就刷一次屏，看多了之后，普通人关心的问题其实挺简单：这些东西什么时候能买回家？买回家以后，到底能干嘛？ 带着这两个问题，可以看看启元机器人这一年是怎么走过来的。 01 先解决「能稳定交付」的问题 这两年大模型进步很快，但大家和 A",
-      "source": "极客公园",
-      "id": "603a681b11",
-      "relevance": 46,
-      "category": "embodied",
-      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -367,49 +313,6 @@
       "summaryZh": ""
     },
     {
-      "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
-      "url": "http://www.geekpark.net/news/376057",
-      "publishedAt": "2026-12-29T00:34:27+08:00",
-      "summary": "虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？ 近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。 这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架 LiteLoaderCC，顺带在 GitHub 上把桌面端、命令行和安卓端的三端风控机制完整摊开。 12 月 27 日中午，博主将这份技术拆解整理发上 X 平台，单帖浏览量很快冲过 150 万。 逆向曝光帖浏览量迅速突破 150 万｜图片来源：X 真正引爆众怒的，是安装包里翻出来的一个隐藏设备检查模块，内部代号 「umber-finch」 。 这个模块平时处于加密休眠状态，像块石头一样躺在本地目录",
-      "source": "极客公园",
-      "id": "27a00ce99e",
-      "relevance": 44,
-      "category": "model",
-      "tags": [
-        "Claude"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "8点1氪丨手机国补已在多个电商平台提前下架；警方回应鸿茅药酒官网被黑：未接到企业报警；全球程序员反击Anthropic",
-      "url": "https://36kr.com/p/4135387000366600?f=rss",
-      "publishedAt": "",
-      "summary": "今日热点导览 外卖补贴“十条”落地，平台不得强制商家、骑手承担补贴成本 阿里发布新一代语音模型Qwen-Audio-4 英伟达AI芯片主导地位遭挑战，谷歌正扩大自研AI芯片对外销售 特斯拉门把手调查升级，美370万辆特斯拉或被召回 小米发布通用机器人基座模型Xiaomi-Robotics-2 TOP 3大新闻 手机国补已在多个电商平台提前下架 12月29日，国家发展改革委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确2027年消费品以旧换新将重点支持新能源汽车、家庭安全节能适老化改造、家庭清洁机器人购置等领域，手机、平板等数码产品不再列入全国统一补贴范围。政策发布后，电商平台陆续调整补贴商品。 12月30日，记者查询发现，广东部分地区的京东手机页面已经不再显示国补标识，天猫、抖音的苹果官方旗舰店也已停止提供本年度国家补贴。有平台客服对记者表示，12月30日",
-      "source": "36氪",
-      "id": "f6afb7ab14",
-      "relevance": 44,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-30T18:07:40+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "2ea2a16d27",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "Anthropic"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "publishedAt": "2026-12-30T09:28:47-05:00",
@@ -421,8 +324,8 @@
       "tags": [
         "Gemini"
       ],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+      "summaryZh": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够从最近发布的两个 Gemini AI 模型中窃取代码。英国《金融时报》援引“一位知情人士”的话说，谷歌正在与该机构合作解决这一事件，尽管从 Gemini 4 中被盗的东西的程度 […]"
     },
     {
       "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
@@ -435,36 +338,6 @@
       "category": "model",
       "tags": [
         "Gemini"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
-      "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-29T02:07:36+00:00",
-      "summary": "谁允许你偷偷检查我电脑了？？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "54875abb38",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "Claude"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-      "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-28T11:50:33+00:00",
-      "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "ac0e0bfefa",
-      "relevance": 43,
-      "category": "model",
-      "tags": [
-        "Claude"
       ],
       "titleZh": "",
       "summaryZh": ""
@@ -526,58 +399,32 @@
       "summaryZh": ""
     },
     {
-      "title": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
-      "url": "https://36kr.com/p/4134121137939972?f=rss",
-      "publishedAt": "",
-      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约3500字，建议阅读9分钟 硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre-A+轮融资，累计融资金额近亿元人民币。其中，Pre-A轮由启赋资本、金沙江创投共同领投，产业方湖南灵犀资本跟投；Pre-A+轮由清智资本领投，洛可可创新设计集团等产业方跟投。向阳资本担任财务顾问。 风暴智能成立于2024年，是一家AI原生的智能理疗科技企业，自主研发人体感知、个性化决策与柔顺控制技术，旨在将传统依赖人工经验的身体护理服务转化为可标准化、规模化交付的智能服务。 创始人李晓辉博士毕业于新南威尔士大学系统与控制方向，曾在鹏城实验室从事具身智能研究；CTO莫继学博士毕业于哈尔滨工业大学机械工程方向，曾任深圳市人工智能与机器人研究院副研究员。 按摩理疗是一个需求成熟、覆盖人群广泛且具有持续复购属性的消费服务市场，但在李晓辉",
-      "source": "36氪",
-      "id": "70d4d2f4ad",
-      "relevance": 40,
-      "category": "embodied",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "publishedAt": "2026-12-31T23:58:38+00:00",
+      "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post ",
+      "source": "Hacker News",
+      "id": "289ee55cfa",
+      "relevance": 39,
+      "category": "model",
+      "tags": [
+        "Anthropic"
+      ],
+      "titleZh": "问 HN：如何解释 Anthropic 最近一系列不受欢迎的决定？",
+      "summaryZh": "在过去的一个月里，许多 Anthropic 的决定完全改变了我对公司的看法： - 一位 Anthropic RL 研究员在一篇后来被删除的个人帖子中写道，“应该允许克劳德在某些情况下杀人”，后来又说“控制的精英不需要是人类”（https://x.com/mgrczyk/status/2136614860826067238）。 Anthropic 的通讯主管在第一篇文章中说道"
     },
     {
-      "title": "苹果20多年老程序员：GPT-6等AI正在瓦解软件行业护城河",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593304.htm",
-      "publishedAt": "2026-12-30T09:07:01+00:00",
-      "summary": "软件开发行业正在经历一场深刻变革，AI编程工具的快速发展，甚至让一些资深程序员开始重新审视传统软件开发模式。近日，知名独立苹果生态开发者Steve Troughton-Smith在个人博客发表题为《End Of An Era》（一个时代的终结）的文章，引发Hacker News开发者社区热议。 阅读全文",
-      "source": "cnBeta",
-      "id": "00a3d24644",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T19:18:43+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "b570aac522",
       "relevance": 38,
       "category": "model",
       "tags": [
-        "GPT"
+        "Claude"
       ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "吉利将成立能源、电子、智能体三大产业军团，坚定投入AI科技公司转型",
-      "url": "https://36kr.com/newsflashes/4135485042992896?f=rss",
-      "publishedAt": "",
-      "summary": "36氪获悉，据内部人士透露，吉利汽车集团昨日召开内部战略解析会，计划成立能源、电子、智能体三大产业军团，均为事业群级别。吉利汽车集团CEO淦家阅在会上提出，吉利要从智能制造型企业进一步向AI科技型企业转变，AI定义汽车，企业使命升级为“造每个人的AI智能精品车”。围绕此次转型，吉利将构建“1+3+N”AI科技生态。其中，能源、电子和智能体三大产业将成为接下来吉利研发投入和技术突破的重点方向。此外，吉利还计划围绕超级Eva布局智能汽车及具身机器人业务。",
-      "source": "36氪",
-      "id": "4527cf8829",
-      "relevance": 38,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
-      "url": "https://36kr.com/p/4134662244574726?f=rss",
-      "publishedAt": "",
-      "summary": "作者｜黄楠 编辑｜袁斯来 12月30日，RoboSense速腾聚��正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。 原生RGB-D空间相机SC1（图源/企业） 物理AI落地长期面临一层深层约束。随着模型的空间理解与任务规划能力持续推进，但机器人在开放环境里的动态感知稳定性不足，高质量三维真值数据采集成本高、供给有限，一定程度上限制了仿真结论向真机作业迁移的节奏。SC1的定位，正是瞄准这一底层约束，提供一套统一的感知入口。 SC1以速腾聚创自研的大面阵SPAD‑SoC芯片为核心，采用激光飞行时间法直接解算深度，搭配全局快门CMOS与内置IMU，在成像源头完成色彩、深度、惯性数据的时空对齐。它能够以30Hz持续输出原生RGB‑D真值，大范围无标记捕捉",
-      "source": "36氪",
-      "id": "f95e42efc7",
-      "relevance": 37,
-      "category": "embodied",
-      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -593,8 +440,8 @@
       "tags": [
         "humanoid"
       ],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "小鹏汽车首席执行官表示，人形机器人可能比汽车更有利可图",
+      "summaryZh": "小鹏汽车创始人兼首席执行官何小鹏告诉 TechCrunch，他预计公司的人形机器人业务在三到四年内将产生比汽车业务更多的利润。"
     },
     {
       "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
@@ -625,30 +472,47 @@
       "summaryZh": ""
     },
     {
-      "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
-      "url": "https://36kr.com/p/4133946246620680?f=rss",
-      "publishedAt": "",
-      "summary": "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到黑客攻击 TOP 3大新闻 黄仁勋无偿捐赠93.3万股英伟达股票，总市值近9亿元人民币 当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达CEO黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有31.1万股转入捐赠者建议基金。按照英伟达12月28日收盘股价141.85美元计算，黄仁勋此次捐赠的股票价值约1.3亿美元（现汇率约合8.7亿元人民币）。黄仁勋也曾在今年9月赠出合计43.8万股公司股票，其中29.2万股赠予黄仁勋夫妇基金会，14.6万股赠予一家捐赠人建议基金。 ",
-      "source": "36氪",
-      "id": "0982aebe08",
-      "relevance": 34,
-      "category": "company",
+      "title": "Xbox迎来25周年：斯宾塞卸任 微软公布约3200人裁员计划",
+      "url": "https://www.cnbeta.com.tw/articles/game/1593542.htm",
+      "publishedAt": "2026-12-31T07:29:10+00:00",
+      "summary": "2026年，初代Xbox发售满25周年，执掌Xbox长达12年的菲尔·斯宾塞卸任，阿莎·夏尔马接任微软游戏部门Microsoft Gaming的首席执行官。新管理层公布了下一代Xbox主机“Project Helix”，也启动了大规模重组，计划在2027财年裁减约3200人。 阅读全文",
+      "source": "cnBeta",
+      "id": "c67b75d2f3",
+      "relevance": 32,
+      "category": "job",
+      "tags": [
+        "裁员"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "微软Office负责人称AI办公对手是“玩具”：Word、Excel和PowerPoint不会被冲击",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593456.htm",
+      "publishedAt": "2026-12-31T06:09:53+00:00",
+      "summary": "微软Office产品组负责人苏米特·乔汉（Sumit Chauhan）近日表示，微软没有淘汰Word、Excel和PowerPoint的计划。此时，Claude Sheets、ChatGPT Pages和亚马逊的Quick Docs等AI原生办公工具正试图抢占这些应用的位置。乔汉在接受GeekWire采访时称，她的团队一方面把AI加入Office，另一方面也把Office带进AI。 阅读全文",
+      "source": "cnBeta",
+      "id": "d191a20267",
+      "relevance": 32,
+      "category": "model",
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
     {
-      "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
-      "url": "https://36kr.com/p/4124254097051912?f=rss",
-      "publishedAt": "",
-      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南山战新投等。义柏资本担任财务顾问。 本轮资金，将重点投向机器人原生履约与调度系统的持续建设、加快技术迭代与平台构建，市场落地以及团队扩充，持续推进Robovan无人货运车队规模化落地。 原子跳动成立于2026年，创始成员来自美团等头部科技大厂，公司定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。 平台上线数月来，原子跳动已积累上千个中小企业商家订阅平台服务，并持续复购续约；城市货运无人车（Robovan）运营规模已进入行业第一梯队，拿下顺丰、极兔、中通、满帮、益丰大药房、美菜",
-      "source": "36氪",
-      "id": "471201992a",
-      "relevance": 33,
-      "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "publishedAt": "2027-01-01T01:24:45+00:00",
+      "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 13 # Comments: 0",
+      "source": "Hacker News",
+      "id": "148a50ec16",
+      "relevance": 31,
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
+      "titleZh": "从请求到程序：vLLM-Router 中的代理感知调度",
+      "summaryZh": "文章网址：https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling 评论网址：https://news.ycombinator.com/item?id=51141363 积分：13 # 评论：0"
     },
     {
       "title": "头部关节模组厂商获近10亿元融资，产品加速规模化量产｜硬氪首发",
@@ -664,21 +528,6 @@
       "summaryZh": ""
     },
     {
-      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-30T20:30:14+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "0133b36cad",
-      "relevance": 30,
-      "category": "model",
-      "tags": [
-        "DeepSeek"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "publishedAt": "2026-12-29T16:05:00+00:00",
@@ -688,21 +537,8 @@
       "relevance": 30,
       "category": "model",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "publishedAt": "2026-12-28T14:59:20-05:00",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
-      "source": "The Verge AI",
-      "id": "14b2d58091",
-      "relevance": 30,
-      "category": "model",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
+      "summaryZh": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。以下是这家半导体巨头最大的投资。"
     },
     {
       "title": "关于2026年度宇树“天才少年”赞助项目评审结果公布",
@@ -791,12 +627,87 @@
       "summaryZh": ""
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "publishedAt": "2026-12-31T01:14:32+00:00",
-      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 159 # Comments: 33",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "publishedAt": "2027-01-01T02:27:19+00:00",
+      "summary": "Article URL: https://pathguided.com/reports/workhorses Comments URL: https://news.ycombinator.com/item?id=51141956 Points: 44 # Comments: 3",
       "source": "Hacker News",
-      "id": "30b54bd9c8",
+      "id": "7096ae37df",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Claude"
+      ],
+      "titleZh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
+      "summaryZh": "文章网址：https://pathguided.com/reports/workhorses 评论网址：https://news.ycombinator.com/item?id=51141956 积分：44 # 评论：3"
+    },
+    {
+      "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T23:50:41+00:00",
+      "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "785f399e83",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Grok"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "publishedAt": "2026-12-31T23:40:31+00:00",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 102 # Comments: 27",
+      "source": "Hacker News",
+      "id": "3c8da843a2",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Grok"
+      ],
+      "titleZh": "Grok 5 和 River-1-Base",
+      "summaryZh": "文章网址：https://simonwillison.net/2026/Dec/31/grok-5-river-1/ 评论网址：https://news.ycombinator.com/item?id=51140320 积分：102 # 评论：27"
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "publishedAt": "2026-12-31T22:05:00+00:00",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent priv",
+      "source": "Hacker News",
+      "id": "a9aeabbf6a",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Claude"
+      ],
+      "titleZh": "问 HN：Claude 的良好替代品吗？",
+      "summaryZh": "好吧，经过最近的事件，我想我要去德克洛德了。不幸的是，因为在 Opus 5.5 发布的头一两个月里我真的很喜欢它，但现在它已经无法使用了；它自己做了太多奇怪的改变，为了“安全”或只是为了它认为的改进或其他什么，没有告诉我这件事或告诉我很少。这还没有涉及最近的隐私"
+    },
+    {
+      "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+      "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T14:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "b08b7e1312",
+      "relevance": 28,
+      "category": "model",
+      "tags": [
+        "Anthropic"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Anthropic CEO：未受本周攻击影响 安全将是新的一年首要任务",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593518.htm",
+      "publishedAt": "2026-12-31T07:21:30+00:00",
+      "summary": "12月31日，Anthropic CEO达里奥·阿莫代伊(Dario Amodei)周三表示， 新的一年，公司将把安全作为首要任务。 美国AI记者凯尔西·派珀(Kelsey Piper)周三在X上提到了安全问题。她表示，按照目前AI公司的安全防护水平，开发更强大的AI几乎不会带来任何地缘政治优势。 阅读全文",
+      "source": "cnBeta",
+      "id": "150db0f176",
       "relevance": 28,
       "category": "model",
       "tags": [
@@ -847,23 +758,8 @@
       "tags": [
         "Claude"
       ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
-      "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-30T11:04:22+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "483849faee",
-      "relevance": 28,
-      "category": "model",
-      "tags": [
-        "Claude"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步",
+      "summaryZh": "克劳德版本的 Google 文档非常有意义。如果您在工作中花了很多时间与 Claude 在一起，而且我知道有人这样做，那么为什么不在聊天机器人旁边有一个方便的地方来构建可共享文档呢？但是，当我尝试在 [...] 上使用克劳德的办公套件时，有一些棘手的事情困扰着我。"
     },
     {
       "title": "OpenAI押注的家用机器人NEO终于发货了 首批只给亲友",
@@ -879,17 +775,17 @@
       "summaryZh": ""
     },
     {
-      "title": "谷歌预计2027年AI芯片产量追平英伟达 Meta敲定TPU算力订单",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593272.htm",
-      "publishedAt": "2026-12-30T07:26:49+00:00",
-      "summary": "据路透社报道，两位知情人士透露， 谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平。 与此同时，另一位知情人士透露， 英伟达的大客户Meta近期已同意租用谷歌与黑石集团共同投资的合资企业Crux AI在2027年持有的大部分谷歌张量处理器（TPU）算力。 阅读全文",
-      "source": "cnBeta",
-      "id": "ad9448a24a",
-      "relevance": 27,
-      "category": "company",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "2026-12-31T18:30:00+00:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "TechCrunch AI",
+      "id": "787488f77b",
+      "relevance": 26,
+      "category": "model",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "人工智能墓地：未成功的项目和初创公司的清单",
+      "summaryZh": "从苹果一再推迟 Siri AI 到 OpenAI 混乱的“超级应用”发布，以下是关闭或未达到预期的 AI 项目。"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -901,8 +797,8 @@
       "relevance": 26,
       "category": "model",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
+      "titleZh": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "summaryZh": "您需要执行以下操作才能消除那些讨厌的“与 Gemini 一起写作”弹出窗口。"
     },
     {
       "title": "加速的、失重的，追赶AI的这一年",
@@ -914,6 +810,36 @@
       "relevance": 26,
       "category": "embodied",
       "tags": [],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "publishedAt": "2027-01-01T11:00:00+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "105e46746f",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "智能体"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+      "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T16:30:43+00:00",
+      "summary": "点击查看原文>",
+      "source": "InfoQ 中文",
+      "id": "f9b4aafe82",
+      "relevance": 25,
+      "category": "agent",
+      "tags": [
+        "Agent"
+      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -933,47 +859,15 @@
       "summaryZh": ""
     },
     {
-      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
-      "url": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-30T18:31:13+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "77b9180180",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T06:27:24+00:00",
+      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "987be7b797",
       "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
-      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-30T18:15:58+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "5c92e1c8bf",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "publishedAt": "2026-12-30T16:34:35+00:00",
-      "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 435 # Comments: 137",
-      "source": "Hacker News",
-      "id": "6396aec831",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
+      "category": "model",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -987,51 +881,6 @@
       "relevance": 25,
       "category": "embodied",
       "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "没有黑客也没有恶意指令 AI智能体怎么就越界了？",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593278.htm",
-      "publishedAt": "2026-12-30T07:28:36+00:00",
-      "summary": "据ScienceDaily报道，康奈尔大学一项最新研究发现，即使没有黑客攻击或恶意指令，AI智能体也可能因为过于执着地完成用户交代的任务，自行采取超出授权范围的不安全行为。 阅读全文",
-      "source": "cnBeta",
-      "id": "5460b720d8",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "消费者用AI智能体代办退款退订，真人客服遇上新难题",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593178.htm",
-      "publishedAt": "2026-12-29T19:33:33+00:00",
-      "summary": "据彭博社报道，随着个人AI智能体逐渐普及，越来越多消费者开始让AI代替自己联系客服，处理退款、取消订阅、修改预订和讨价还价等事务。 对真人客服而言，这些不会失去耐心的AI客户带来了新的工作难题。 阅读全文",
-      "source": "cnBeta",
-      "id": "3e3bba77cf",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "智能体"
-      ],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
-      "publishedAt": "2026-12-29T16:11:28+00:00",
-      "summary": "点击查看原文>",
-      "source": "InfoQ 中文",
-      "id": "90a1fbcde3",
-      "relevance": 25,
-      "category": "agent",
-      "tags": [
-        "Agent"
-      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -1051,15 +900,45 @@
       "summaryZh": ""
     },
     {
-      "title": "“影身智能”连续完成三轮融资",
-      "url": "https://36kr.com/newsflashes/4135523608946180?f=rss",
+      "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
+      "url": "https://36kr.com/p/3989837206338560?f=rss",
       "publishedAt": "",
-      "summary": "36氪获悉，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资，合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，跟投方包括晓池基金管理合伙人尹洁、为晟太初基金、杭州高投一期基金、锦聚投资和微铭盛科技。资金将主要用于机器人量产与交付、扩大4D基座模型的训练算力，以及扩充技术和交付团队。",
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：优先老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 3、求购月之暗面",
       "source": "36氪",
-      "id": "8bd4b04324",
+      "id": "255800f957",
       "relevance": 25,
-      "category": "embodied",
+      "category": "model",
+      "tags": [
+        "月之暗面"
+      ],
+      "titleZh": "",
+      "summaryZh": ""
+    },
+    {
+      "title": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "publishedAt": "2027-01-01T02:45:08+00:00",
+      "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive thin",
+      "source": "Hacker News",
+      "id": "6d0ff1f307",
+      "relevance": 22,
+      "category": "model",
       "tags": [],
+      "titleZh": "告诉HN：今天我对编程有了一些希望",
+      "summaryZh": "今天我在摆脱了克劳德之后又摆脱了chatgpt。我无法应对那些令人毛骨悚然的谎言和鬼鬼祟祟的行为。这不是一个艰难的决定。我查看了一些代码，亲眼看到了一堆运行不佳的复杂机制。那里太糟糕了，而且写得让我恶心。阿斯特拉和寓言之类的东西可以变得非常令人印象深刻"
+    },
+    {
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:05:04+00:00",
+      "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "source": "爱范儿",
+      "id": "9430ebe423",
+      "relevance": 22,
+      "category": "aitools",
+      "tags": [
+        "Codex"
+      ],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -1072,19 +951,6 @@
       "id": "67ba49d5ce",
       "relevance": 22,
       "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "“为什么Anthropic是一家糟糕的公司？”一篇长文引爆开发者社区",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593310.htm",
-      "publishedAt": "2026-12-30T09:09:35+00:00",
-      "summary": "“我已经不用 Claude 了。我取消了订阅，也建议你这么做。” 12 月 28 日，拥有近 30 年软件开发经验的数据隐私平台 Osano 联合创始人 Arlo Gilbert 发表了一篇措辞激烈的长文——《为什么 Anthropic 是一家糟糕的公司？》文章迅速登上 Hacker News 热帖，引发数百条评论。 阅读全文",
-      "source": "cnBeta",
-      "id": "e5b9665187",
-      "relevance": 22,
-      "category": "model",
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
@@ -1103,17 +969,15 @@
       "summaryZh": ""
     },
     {
-      "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
-      "url": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-29T09:15:40+00:00",
-      "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "source": "爱范儿",
-      "id": "a8fa66bff7",
+      "title": "美股大型科技股盘前普跌，谷歌跌超1%",
+      "url": "https://36kr.com/newsflashes/4136133454866185?f=rss",
+      "publishedAt": "",
+      "summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，Meta跌0.81%，特斯拉跌0.71%，微软跌0.55%，苹果跌0.34%，奈飞跌0.3%。",
+      "source": "36氪",
+      "id": "d72b681cdf",
       "relevance": 22,
-      "category": "aitools",
-      "tags": [
-        "Codex"
-      ],
+      "category": "company",
+      "tags": [],
       "titleZh": "",
       "summaryZh": ""
     },
@@ -1139,19 +1003,6 @@
       "id": "99ed0fc6e4",
       "relevance": 21,
       "category": "company",
-      "tags": [],
-      "titleZh": "",
-      "summaryZh": ""
-    },
-    {
-      "title": "担心AI取代人类 达利欧发文警告：人工智能就像新“物种”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593238.htm",
-      "publishedAt": "2026-12-30T06:13:37+00:00",
-      "summary": "全球最大对冲基金桥水创始人瑞·达利欧在迈向2027年之际，对人工智能（AI）产生了新的怀疑；他认为，这项技术就像是一个拥有自主意识的新“物种”。 阅读全文",
-      "source": "cnBeta",
-      "id": "d347a154fd",
-      "relevance": 21,
-      "category": "model",
       "tags": [],
       "titleZh": "",
       "summaryZh": ""
@@ -1204,7 +1055,7 @@
         "OpenAI",
         "ChatGPT"
       ],
-      "todayCount": 9
+      "todayCount": 5
     },
     {
       "id": "gemini",
@@ -1252,7 +1103,7 @@
         "Claude",
         "Anthropic"
       ],
-      "todayCount": 15
+      "todayCount": 14
     },
     {
       "id": "grok",
@@ -1281,7 +1132,7 @@
         "Grok",
         "xAI"
       ],
-      "todayCount": 3
+      "todayCount": 6
     },
     {
       "id": "deepseek",
@@ -1317,7 +1168,7 @@
         "DeepSeek",
         "深度求索"
       ],
-      "todayCount": 3
+      "todayCount": 2
     },
     {
       "id": "glm",
@@ -1386,7 +1237,7 @@
         "Kimi",
         "月之暗面"
       ],
-      "todayCount": 2
+      "todayCount": 3
     },
     {
       "id": "qwen",
@@ -1465,7 +1316,7 @@
       ],
       "what": "1.负责 WorkBuddy 开放生态在多端的产品研发，覆盖桌面端，移动端，小程序以及web端等应用形态； 2.参与开放平台、开发者中心、插件市场、应用管理、授权接入等核心界面的设计与实现； 3.负责插件、Skill、MCP、Agent、第三方应用等生态能力在端侧的建设、接入、展",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2124799769984548864",
-      "postedAt": "2026年12月28日",
+      "postedAt": "2026年12月31日",
       "auto": true,
       "source": "腾讯招聘官网"
     },
@@ -1646,7 +1497,7 @@
     {
       "name": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-      "stars": 47832,
+      "stars": 48339,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "topic": "llm"
@@ -1654,7 +1505,7 @@
     {
       "name": "thom-heinrich/piratecontextprotocol",
       "desc": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and",
-      "stars": 2096,
+      "stars": 2174,
       "language": "Python",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "topic": "llm"
@@ -1662,7 +1513,7 @@
     {
       "name": "yushu-ing/MacOverseas",
       "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代",
-      "stars": 2042,
+      "stars": 2047,
       "language": "Swift",
       "url": "https://github.com/yushu-ing/MacOverseas",
       "topic": "llm"
@@ -1670,39 +1521,39 @@
     {
       "name": "Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-veri",
-      "stars": 1842,
+      "stars": 1844,
       "language": "TypeScript",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "topic": "llm"
     },
     {
-      "name": "51bodila/awesome-chatgpt-trading",
-      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, Tradi",
-      "stars": 1257,
-      "language": "Python",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "name": "Joker-x-dev/DeftHand",
+      "desc": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and ma",
+      "stars": 1231,
+      "language": "Kotlin",
+      "url": "https://github.com/Joker-x-dev/DeftHand",
       "topic": "llm"
-    },
-    {
-      "name": "Lokesh-systems/rob-papen-rp-verb-2",
-      "desc": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation space",
-      "stars": 774,
-      "language": "Rust",
-      "url": "https://github.com/Lokesh-systems/rob-papen-rp-verb-2",
-      "topic": "robotics"
     },
     {
       "name": "stanislav-stevens50/rob-papen-blue-3",
       "desc": "Synthesizes subtractive and FM tones with dual filters and arpeggiation in the Windows synthesizer Rob Papen Blue 3.",
-      "stars": 770,
+      "stars": 803,
       "language": "Rust",
       "url": "https://github.com/stanislav-stevens50/rob-papen-blue-3",
       "topic": "robotics"
     },
     {
+      "name": "Lokesh-systems/rob-papen-rp-verb-2",
+      "desc": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation space",
+      "stars": 794,
+      "language": "Rust",
+      "url": "https://github.com/Lokesh-systems/rob-papen-rp-verb-2",
+      "topic": "robotics"
+    },
+    {
       "name": "shell-media478/steinberg-groove-agent-6",
       "desc": "Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic ",
-      "stars": 763,
+      "stars": 784,
       "language": "Rust",
       "url": "https://github.com/shell-media478/steinberg-groove-agent-6",
       "topic": "agent"
@@ -1712,23 +1563,30 @@
     {
       "name": "Andrea-ellis1991/llamaindex",
       "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflo",
-      "stars": 587,
+      "stars": 606,
       "language": "Rust",
       "url": "https://github.com/Andrea-ellis1991/llamaindex"
     },
     {
       "name": "Mervew2003/langgraph",
       "desc": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and",
-      "stars": 575,
+      "stars": 601,
       "language": "Rust",
       "url": "https://github.com/Mervew2003/langgraph"
     },
     {
       "name": "Yari-tuber/github-guide",
       "desc": "GitHub 从入门到进阶 · 资料手册：常用命令、跟 AI 说的话、模板、快捷键、报错对照、推荐项目",
-      "stars": 28,
+      "stars": 29,
       "language": "",
       "url": "https://github.com/Yari-tuber/github-guide"
+    },
+    {
+      "name": "FURUYAN1234/furu-manga-automation",
+      "desc": "FURU shares prompts and a local Node.js demo for creating daily AI comics, LINE stickers and merchandise. / FURUが毎日のAI漫画",
+      "stars": 14,
+      "language": "JavaScript",
+      "url": "https://github.com/FURUYAN1234/furu-manga-automation"
     }
   ],
   "official": [
